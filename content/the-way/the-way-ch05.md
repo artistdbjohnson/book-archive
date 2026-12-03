@@ -4,7 +4,9 @@ The thirteenth day was a Sabbath, so the gate stayed shut, and I didn't have any
 
 Everybody in the city had lit a lamp before sundown the night before, for the Sabbath. My father lit ours every week of my life, right before the sun went down. I hadn't lit mine. It was on the shelf where it always was, full of oil, with the flint beside it.
 
-I spent most of that day sitting at the top of the outside stair with my back against the door. I thought about the woodworker's wife sitting in the sawdust with her face in her apron. I thought about the man sitting on the step down the street from the lane, with his knees up, turning his head every so often to look down it. I wondered if he was still sitting there, all through the Sabbath, or if somebody else was sitting there for him. I didn't go up to the Temple. I didn't go anywhere. When the sun went down and the first three stars came out over the vats, the Sabbath was over, and I went inside and lay down.
+I spent most of that day sitting at the top of the outside stair with my back against the door. I thought about the woodworker's wife sitting in the sawdust with her face in her apron. I thought about the man sitting on the step down the street from the lane, with his knees up, turning his head every so often to look down it. I wondered if he was still sitting there, all through the Sabbath, or if somebody else was sitting there for him. When I was a boy, the Sabbath was the best day of the week in our house. My mother cooked everything the day before, so the food was cold but there was plenty of it, and my father didn't go out to work, and nobody yelled at anybody. Stephen used to come over in the afternoon and we would sit on the roof and not argue, because his mother said arguing on the Sabbath was a kind of work. We broke that rule about every week. I thought about that, sitting on the stair, and it didn't help the way I wanted it to.
+
+I didn't go up to the Temple. I didn't go anywhere. When the sun went down and the first three stars came out over the vats, the Sabbath was over, and I went inside and lay down.
 
 On the fourteenth day I opened the gate the same as always.
 
@@ -18,6 +20,8 @@ The man with the ink on his finger came a little before the fourth hour.
 
 He didn't come to the counter this time. He came out from the city with another man, a big one in a plain brown cloak with no tablet, and the two of them stood in the shade of the arch on the city side and watched. That was all they did. Every load that came in, they looked at it, and they looked at the man bringing it, and they watched me take the copper and make the mark and hand over the token. The man with the ink didn't write anything down that I could see. He didn't have to. Everybody who came through that gate could see the two of them standing there, and everybody could see that they were watching me.
 
+It's hard to say what that does to a gate. A toll counter only works because nobody thinks about it. A man pays, he grumbles, and he goes on in, and by the time he gets to the market he's forgotten my face. With those two standing in the shade, every man who came up to my counter knew somebody was looking at him, and he started to wonder why. He wondered what I was going to write. A few of them looked from me to the two men and back, trying to work out if I was with them.
+
 Around midday the charcoal man came in.
 
 He brought charcoal in from the hills every week on two donkeys, and he'd been paying me for those donkeys for as long as I'd had the gate. Usually he talked the whole time he counted, about his daughters and the price of everything and his back. That day he counted out his coppers and didn't say anything. When I gave him his token, he leaned in a little over the counter.
@@ -27,6 +31,8 @@ He brought charcoal in from the hills every week on two donkeys, and he'd been p
 "It's the same toll."
 
 "I know it's the same toll." He tipped his head a little toward the arch, without looking at it. "It's not you. I just don't want to be standing where they're standing." He took his token and went in with his donkeys, and he didn't look at the two men in the shade when he went past them, and they looked at him the whole way.
+
+The Sheep Gate was on the other side of the city, over by the pool where they washed the sheep before they went up to the Temple for the sacrifices. It was a good long walk around the outside of the wall for a man with two loaded donkeys. He was willing to do that walk every week from now on so he wouldn't have to stand at my counter. He was right that it wasn't me. That didn't make me feel any better about it.
 
 Not long after that a man came in from the road with his jaw tied up. He had a strip of cloth wrapped under his chin and knotted on top of his head, so the two ends of it stuck straight up out of his hair, and one whole side of his face was swollen out round and shiny. He had a sack of lentils on his shoulder. He paid for it, and then he asked me, talking out of the good side of his mouth, if I knew a man in the city who pulled teeth.
 
@@ -38,11 +44,15 @@ In the middle of the afternoon a man I knew from his copper stopped at my counte
 
 "They took another house," he said, low. "Over by the hide sellers. Last night, as soon as the Sabbath was out."
 
+I knew what that meant by then. The council's men didn't break into houses on the Sabbath, because that would have been work, so they waited for it to end and then they went out that same night. Taking a house meant they came with torches and a list, and they pulled out whoever's name was on it and walked him up to the high priest's people to be questioned and beaten, and sometimes worse. Whoever was left in the house was on their own after that.
+
 I didn't say anything. I looked at the arch. The two men were still in the shade there, and the big one was looking at us.
 
 "I'm just telling you," the leather worker said. "So it's been said to somebody." He took his hand off my counter and went in.
 
 When I locked up that evening, I stood and looked at the tablet before I put it away. I ran my finger down the marks the way the clerk does. The count was right, but it was smaller. It was smaller than any first day of the week I could remember at that gate, and I knew it was only going to get smaller, because the charcoal man wasn't the only one who was going to come round by the Sheep Gate. The clerk had told me to keep the number right, and the number was right. It just wasn't going to be enough, and I had no way to make it bigger. I couldn't go out on the road and bring people in.
+
+I knew how the farming rights thought, because I had been doing their thinking for four years. They had paid good money for the right to take the tolls at that gate, and they had to get it back with something left over. If my gate fell off, they wouldn't ask about the men in the shade. They would ask what was wrong with their collector, and before long they would put somebody else on my stool who could bring the count back up. That was the whole of my value to them, a number that came in right every week. Without that I was just a big man with a key.
 
 I walked home the long way.
 
@@ -80,6 +90,8 @@ She didn't say anything about it. She took the boy in through the door, and he d
 
 I went out of the yard by the passage and back up the hide sellers' street the way the men had come, because I knew they'd gone the other way. I walked home under the hides with my hands at my sides.
 
+I worked it out on the way. The boy's father had been in that house by the hide sellers, the one the leather worker told me about, or one like it. The women had gotten the boy out the back before the men came in, and they had been trying to get him into a neighbor's house when he broke loose to go back for his father. The men with the torch had been looking for anyone who ran. I don't know that for sure. It's what fit.
+
 When I got up to my room, I didn't light the lamp. I sat on the cot in the dark. My shins hurt where his heels had got me. That was all. I had carried a boy about four steps and knelt down behind some jars with him, and that was the whole of what I'd done. I didn't know whose boy he was, or whose house they had taken, or whether his father was in the upper city by now with his wrists tied. I didn't know what I'd have done if that man had come around the jars. I knew what my hand would have done. I didn't know what would have happened after.
 
 In the morning, out at the gate, I saw the dust.
@@ -89,6 +101,8 @@ There was a long smear of it down the front of my tunic, from the boy's feet and
 I didn't brush it off. I unlocked the box, and I set the tablet in its groove.
 
 The two men came back a little before the fourth hour, and they stood in the shade of the arch the same as before. The man with the ink looked at me, and then he looked down at the front of my tunic, and then he looked back up at my face. He didn't say anything. I took the next copper and made the mark.
+
+I kept waiting for him to come over. I had my answer ready, that I had knelt in some dirt on my way home, which was true. He never asked. I think now he didn't need to ask. He only needed to see it and remember it, the same way he remembered everything, and I think he wanted me to know he had seen it.
 
 Now everybody who came through the arch had to walk past those two men to get to me, and the ones who did looked at my face a little longer than they used to.
 

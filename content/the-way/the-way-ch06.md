@@ -12,7 +12,9 @@ The man with the ink on his finger had watched the whole thing from the shade. H
 
 I worked the rest of the day the same as always. A woman came in with a load of wool on her back, and a man with jars of oil, and two brothers with a cart of bricks. The scarred guard was standing in the bare dust by the post where his onion skins used to be. The count was small again. When the light started to go I locked the box, and I put the key in my pouch, and I walked up into the city.
 
-The streets up that way were wider and cleaner than the ones I lived on, and the people on them walked slower. Most of the shops were closing. A man was sweeping out the front of a perfume seller's, and the street smelled like his shop for a little way, and then it smelled like the city again.
+I went over it all the way up. They could want me about the count, which was small, or about my evenings, which the clerk had warned me somebody was asking about. They could want me about the yard dust. Or they could want nothing much, a question about a load, and send me home. I had never been called up there for nothing in four years.
+
+The streets up that way were wider and cleaner than the ones I lived on, and the people on them walked slower. It was where the priests' families lived, and the rich men who sat on the council, and the men like the ones who held my contract. Most of the shops were closing. A man was sweeping out the front of a perfume seller's, and the street smelled like his shop for a little way, and then it smelled like the city again.
 
 I had been to the offices maybe five times in four years. Once was to sign the contract, and the rest were for the clerk's yearly reckoning, when they went over all the weeks at once. It was a long stone building up past the council hall, with a row of benches out front where people waited, and inside it was one big room with tables, and a man at every table with a board or a tablet or a stack of papyrus in front of him. It smelled like ink and lamp smoke and hot wax. Our clerk was at his table along the side wall. He looked up when I came in, and then he looked back down at his board and didn't look up again.
 
@@ -52,6 +54,8 @@ Out front, on the end of the waiting bench, someone had scratched a game board i
 
 Now they had my name twice, on two different boards, and only one of them was for the tolls.
 
+I had spent four years making marks that turned into coppers, and I knew what a board was for. Once a thing is written down, it doesn't go away when the man who wrote it goes home. It sits there, and anybody who comes along later can read it and do something about it. My name and my father's name and the room I slept in were sitting on a board now in a building full of men who answered to the council. I didn't know who would read it next. I didn't know when.
+
 The woman with the basket came on the seventeenth day.
 
 The two men in the arch had gone by then.
@@ -76,6 +80,10 @@ There was a little door cut into the left-hand side of the big gate, low, so a m
 
 So a woman and a boy with a bundle of cloth weren't going to get through that little door before first light unless somebody they knew was standing there, and the only somebody anyone at that gate knew was me.
 
+I could guess the rest of it without her telling me. Somebody in that woman's house had been taken, or was about to be, and her name or the boy's was on a list, or close enough to one. In daylight there were two men standing in my arch looking at every face that went by. Before first light there was only the night watch and me.
+
+And I knew what it would cost if it went wrong. The farming rights didn't care much about people going out, but they cared about goods, and a bundle of cloth going out to be sold was goods. If I let it through without a copper and without a mark, it was the first time in four years my tablet had been wrong on purpose. A collector who let goods through for nothing was a thief as far as the contract went. A man lost his stool over that, and his name with it.
+
 I locked up that evening and walked home. I didn't lie down. I sat on the edge of the cot in the dark with my sandals still on, and I listened to the dye works go to sleep below me, and I didn't think about much of anything. I knew I was going. I think I knew it at the counter when she said "before first light," and I sat there for half the night anyway, like sitting there was going to change it.
 
 When it was still full dark, I got up and went.
@@ -84,7 +92,9 @@ The streets were empty. The lower market was shut tight, every awning rolled and
 
 The big doors were shut and barred. There was one small lamp burning in the niche by the post, and under it, sitting on the bench with his back against the wall, was the scarred guard.
 
-I hadn't known they'd put him on the night watch. His tall partner was asleep at the other end of the bench with his mouth open. The scarred guard wasn't asleep. He watched me come up out of the dark to my counter, and he didn't get up.
+I hadn't known they'd put him on the night watch. His tall partner was asleep at the other end of the bench with his mouth open.
+
+Of every man on that gate, he was the one I would have picked last. In all the days since he came, he had never said ten words to me. He watched my tablet like he expected it to bite him, and I had always figured that if anybody at that post was going to report me, it would be him. A guard who opened that little door in the dark for somebody who shouldn't go through was risking a lot more than a stool. The Romans flogged men for less. The scarred guard wasn't asleep. He watched me come up out of the dark to my counter, and he didn't get up.
 
 "You're early," he said.
 
@@ -123,3 +133,5 @@ A little after that, the man with the ink on his finger walked over to the post 
 The man with the ink came over to my counter. He looked down at the tablet and read the marks, the donkey man and the loads after him, every one with its copper. He didn't ask me anything. He went back to the shade.
 
 I looked over at the scarred guard. He didn't look back at me. He stood there with his arms at his sides in the bare dust where the onion skins used to be, and he watched the road.
+
+He hadn't lied, I noticed. Loads had come through early, the donkey man and the carts, and it was my tablet. He had only said less than he knew, the way the men in the offices did. I never found out why he did it. He wasn't one of Stephen's people, and he wasn't my friend, and he never once brought it up after. I think he looked at that barefoot boy and decided that was one thing he wasn't going to say, and then he went back to being the man who stood on onion skins.

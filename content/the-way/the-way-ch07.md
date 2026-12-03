@@ -26,6 +26,8 @@ I didn't say anything.
 
 "I know," he said. He put the charcoal back in his belt and stood there for a breath, and then he went back up into the city. The man with the ink on his finger watched him go, and then he looked at me, and he didn't come over.
 
+I knew what he had done, standing there. He could have asked me straight out, and then whatever I said, he would have had to carry it back up to the offices. He made sure not to ask. All he had to tell them after the Sabbath was that the number was right and the collector said there was no mark, and every word of that was true. He was keeping himself clean, and he was keeping me on my stool for a few more days while he did it. I didn't know how many more.
+
 After the clerk was gone, I looked at the tablet in its groove. There wasn't any mark on it for her, and there wasn't any way to put one there now. A mark went on when the copper came in, and there hadn't been any copper.
 
 On my way home that evening, the woodworker's wife was sitting on the step of the shop.
@@ -40,7 +42,11 @@ The rag was still stuffed in the gap of the door. The light was going, and up an
 
 I didn't say anything to that, and she didn't wait for me to. She got up off the step and went inside and pushed the door shut behind her as far as it would go.
 
+Nobody had told her anything about her husband. I found that out later. The Temple guard had walked him up to the high priest's people eight days before, and since then she hadn't heard if he'd been beaten or let go or sent somewhere else, and nobody up there would say. She was sitting on that step every evening so she would be the first to see him if he came walking down the street. And she had just told a toll collector, with the two men from my arch standing at my gate every day, where the next door was. I didn't know if that was trust or if she was just past caring what happened to her.
+
 The Sabbath was the twentieth day. I spent it in my room with the shutter open. The wind had died down in the night, and the dye works was cold and shut again, and in the morning I could hear families going up toward the Temple, the children running ahead and their mothers calling them back. I lay on the cot and listened to them go by. I thought about the woman with the bundle and the boy holding onto her belt, and how far up the north road two people on foot could get in three days, and I didn't know.
+
+I tried to work it out the way I would have worked out a load. A woman carrying a bundle that big walks slow, and a barefoot boy walks slower. Most of a day to reach the first hill town, maybe, if nobody stopped them and they slept rough. By now they could be past the hill towns and into Samaria, where the council's men didn't have much pull, if they had somewhere to go. Or they could be sitting in somebody's yard two villages up with their names on a list that traveled faster than they did. I went back and forth on it most of the day.
 
 On the twenty-first day, the copper seller came through.
 
@@ -50,7 +56,7 @@ I heard him a long way off, the same as always, his pots and pans rattling on th
 
 He took his token and went in, and he didn't look back, and he didn't tell me anything that anybody was saying out on the road.
 
-I locked up that evening when the light started to go, and I walked home through the lower market. I went past the rope maker's lane without looking down it. I went past the woodworker's shop. The step was empty, and the rag was gone out of the door gap. Somebody had fixed the hinge with a strip of leather nailed across it. Then I went on past my own turn, and down the street of the potters, where all the jars were stacked out front with ropes over them for the night, and to the bottom of the potters' steps.
+I locked up that evening when the light started to go, and I walked home through the lower market. I went past the rope maker's lane without looking down it. I went past the woodworker's shop. The step was empty, and the rag was gone out of the door gap. Somebody had fixed the hinge with a strip of leather nailed across it. The first day of the week was the day after the Sabbath, the day they had always gathered on, because it was the day their teacher's friends said they had found his tomb empty. Somebody told me that much later on. I didn't know any of it then. I only knew she had told me where and when. I wasn't sure, walking, whether I was going because of the woman with the bundle or because of the woodworker's wife on her step or just because I couldn't stand another night of sitting on my cot. All three, maybe. Then I went on past my own turn, and down the street of the potters, where all the jars were stacked out front with ropes over them for the night, and to the bottom of the potters' steps.
 
 The lamp shop was at the bottom, on the left. I had walked by it a few times over the years and never paid any attention to it. It had a narrow front, and the shutter was down, and there was a dark doorway beside the shutter. Nobody was standing in the street. I stood across from it for a little bit, the same as I'd stood across from the lane. Then I crossed over and knocked on the door, low, with the flat of my hand, the way I'd seen the woman knock in the yard.
 
@@ -105,3 +111,5 @@ He took his hand off his chest and looked at his wrist. There were red marks on 
 "That too," he said.
 
 He went back to the shade with the big man behind him, and he stood there the rest of the day the same as before. I took the next copper and made the mark. Every so often I looked up and saw him rubbing his wrist.
+
+The honey man paid me without a word and went in fast. I knew what I had done. Up until then I had been a man who didn't say things, and there was no law against a collector keeping his mouth shut. Now I had put my hands on a man who was writing for the council, in front of a guard and a man with honey and anybody else who was looking down the road. He was going to write that down too. I had known it the second I had his wrist, and I would have done it again, and I spent the rest of that afternoon trying to work out which of those two things scared me more.

@@ -18,17 +18,21 @@ It was Stephen.
 
 I had known that face since we were small boys. His tunic was torn open at the shoulder, and there was already blood on it from whatever they had done to him back in the city, and his lip was split. His hands were free, and he kept them down at his sides.
 
+He had grown into a man I didn't always understand. A while before that, he had thrown in with the people who followed the teacher from Galilee, the one the Romans had crucified outside this same city not so many years back. There were a lot of them by then, and there had been a fight among them over the daily bread for the widows. The families who spoke Greek, the ones who had come home to Jerusalem from cities across the sea, said their old women were getting passed over when the food was handed out. So the leaders picked a handful of men they trusted to see that it was done fairly, and Stephen was one of them. I used to watch him go by my gate with a sack of loaves over his shoulder, and sometimes he would stop and tell me who he had fed that morning, like he was giving me a count of his own. He had gotten better at arguing, too, better than he ever was on the roof, and lately he had been arguing in the synagogues with men who didn't like to lose.
+
 Men were bending down all around the ring and picking up rocks. They were choosing them, picking one up and weighing it in their hand and dropping it for another one that fit better. The first one that came was thrown hard from close in, and it hit Stephen in the face, right on the cheekbone under his eye. His head snapped to the side. The second one hit the same side of his face, up by the temple, and the skin opened there and the blood came down over his ear. He staggered, but he stayed on his feet.
 
 I went forward. I put my shoulder into a gap between two men, and the gap closed up on me, and then a thick arm came across my chest and stopped me.
 
 It was a big man's arm, heavy and slick with sweat, and he smelled like onions and lamp oil. He didn't even turn his head to look at me. He set that arm against my chest and leaned on it.
 
-My body knew what to do about that. My hands had known how to move a man since I was young, and four years at that gate had kept them in practice. There's a soft place under the last rib, and when the heel of a hand goes in there hard, a man folds over and can't get his breath, and then one more step puts him on the ground without anyone pulling a knife. My right hand had already started toward it.
+My body knew what to do about that. My hands had known how to move a man since I was young. I was the biggest boy on our street, and when I was about fourteen a man who loaded camels for the caravans going up the Damascus road showed me where a hand goes so a fight ends quick. He said grown men were going to pick on a big boy whether he liked it or not, so he might as well learn to end it before it started. Four years at the gate had kept it in practice, on drunks mostly, and on men who wanted to argue the rate with their fists. I had never needed to do it twice to the same man. There's a soft place under the last rib, and when the heel of a hand goes in there hard, a man folds over and can't get his breath, and then one more step puts him on the ground without anyone pulling a knife. My right hand had already started toward it.
 
 Then a man in front of me turned around and looked right at me.
 
 I knew him. I didn't know his name, but I knew his face, the way I knew a lot of faces from the courts and the market and my own gate, and he knew mine. He had paid me tolls. He knew what I did and whose contract I did it under. There was a warning in the way he looked at me, plain enough that he didn't need to say it out loud, and he held it on me until I understood it.
+
+I understood it because I had been thinking it already. The contract belonged to a few rich men who had bought the right to collect the tolls from the Romans, and they let me sit that arch as long as the count came in right and I didn't make trouble for them. A toll man was only half welcome in most decent houses as it was. People paid me and didn't like me for it, and there were men who wouldn't eat at a table I had eaten at. If the man in my seat put someone on the ground at a stoning the council had called, I would lose the counter by morning, and maybe the room and whatever was left of my name along with it. All of that went through me in about the time it takes to tell it.
 
 My hand came back down to my side. I let the arm hold me, and I let the crowd hold me.
 
@@ -88,7 +92,11 @@ My room was up an outside stair over the drying racks. There was a cot in it, a 
 
 I didn't light the lamp, even though it was full of oil and the flint was sitting right next to it. I watched the window go from gray to dark.
 
+I tried to work out how it had gotten that far. I knew some of it that night, and the rest came to me over the next days, from the market and from men talking at my own counter. Some men from one of the synagogues, the one where the freed slaves and their sons prayed, had been arguing with him for weeks and losing. So they found men who would say they had heard him speak against the Temple and against the Law of Moses, and they took him in front of the council, which was the high priest and the elders who judged that kind of thing. To most of the city, talking against the Temple was close to cursing God, and the Law said a man who cursed God was to be taken outside and stoned. I had heard Stephen say a lot of things over the years. I never once heard him curse God.
+
 When we were boys, Stephen and I used to climb up the ladder onto his father's roof in the evenings and argue until my mother came out into the lane and called up, "Eleazar," and then I had to climb down. He would say the light coming up over the Mount of Olives in the morning was enough for a man to live on, if he would only look at it. I would tell him the man who owned the house didn't take light for rent. He laughed every time, and we would split a loaf and start the whole argument over the next night.
+
+We grew up and went different ways after that. I took the contract, and he took up with the Galilean's people, and each of us thought the other had picked the wrong side of the argument. He still stopped at my counter, though, and he still talked to me the way he had on the roof. About ten days before, I had told him to keep his voice down in the synagogues. He said a man who kept his voice down about the light was only renting it. I had been sore at him for that, and I hadn't gotten over it yet. That was what I was holding onto in the dark, that I had still been a little sore at him.
 
 My father used to say the evening prayer facing the wall, with his hands open in front of him. I knew every word of it. I sat on the cot with my hands between my knees and didn't say any of them.
 

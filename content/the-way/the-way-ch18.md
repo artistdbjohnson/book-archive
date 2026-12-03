@@ -10,6 +10,8 @@ Nobody ate. She'd given him the last of the loaf at midday, and there wasn't any
 
 I lay down on my side with the skin under my head and my sandals on, and my mouth was dry, and my tongue was thick in it, and I lay there and listened to him breathing. It was a bad night for breathing. Every so often he'd stop, and then catch it again, and she'd say something to him low, and he'd say something back. I don't think any of us slept much. The ground was hard and full of small stones, and I kept finding them with my hip and my shoulder and moving, and finding more.
 
+I thought about water most of that night, and I couldn't stop. At the gate there had been a jar man at the corner of the market who would fill a skin for a quarter of a copper, and I used to get annoyed at him for coming by too often to ask. I tried to remember how many times a day I drank there without thinking about it, and I couldn't. And I thought about the girl's father in the tower with his basket, and how he had nodded at me, and I wondered if I had gotten us all the way through that town only to dry up on a ridge the next day. That's how a man thinks with no water in him. It goes around and around.
+
 The stars went round.
 
 When the gray came we got up without saying anything and climbed back up the bank to the road. My legs were stiff all the way up the backs of them, and at the top of the bank I had to stand and wait before they'd carry me. My heel had stuck to the leather again in the night, and when I stood on it, it came away, and I felt it come away and go wet.
@@ -96,6 +98,8 @@ I didn't say anything. The woodworker had opened his eyes.
 
 I sat there with the skin on my shoulder, heavy and cold against my side where it had sweated through the leather. I kept hearing the whole name the way he'd said it. It sounded like somebody else's.
 
+It was my father's name too. That was the part I couldn't get past. My name was mine to put wherever I wanted, but every line with my name on it also said son of Shimon, and anybody in the lower city who read it would know whose son that was. I had spent four years trying to make that name mean an honest count. Now it meant a man the high priest's people wanted to talk to. And I couldn't go back, I understood that now in a way I hadn't on the road. A man whose name was a line didn't sit down at some counter and ask for a stool. He stayed on the road.
+
 He stood up and got his bag and put it on his shoulder.
 
 "I didn't see you," he said. "I want you to know that too. If anybody asks me, I came up the road and saw a lot of people, and I didn't know any of them."
@@ -111,6 +115,8 @@ He looked at the woodworker one more time. He looked at his face, and the gray r
 "Thank you," the wife said.
 
 He nodded to her. Then he picked up his stick, and he went to the bucket and drank once more, and went off up the road north on his own, quick, coughing, the way he'd come down. I watched him up the slope until he was over the top of it.
+
+I thought about why he'd done it. He didn't owe me anything. He had sat by the door the night they wrote my name and never said a word to me. And he had come over to a man on Saul's list, in a village where anybody could see, and told him what was written about him, and then told him where the water was. I don't think he was one of Stephen's people. I think he had just written down a lot of things in that building that he didn't like, and this was one thing he could do about it on his four days off.
 
 The woodworker's wife let her breath out.
 

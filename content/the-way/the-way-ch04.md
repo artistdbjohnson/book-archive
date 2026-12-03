@@ -2,6 +2,8 @@
 
 On the tenth morning, people started going out through my gate with everything they owned. The first one I noticed was a man with a bedroll and two cooking pots tied to his back, and his wife behind him with a baby, and three more children behind her carrying bundles. Traders carry goods, and these people were carrying their houses. Nobody owed a toll going out unless they were taking goods to sell, so I didn't stop them. I watched them go out under the arch and up the north road.
 
+I knew why they were going, or I knew enough. All through the week there had been talk at my counter that the council wasn't done with Stephen's people. Men said the high priest's side had decided that Stephen was the start of it and not the end, and that anyone who had eaten at the same table as him was going to be asked about it. A family that had a cousin in a village up north, or a brother in Samaria, could go and stay with him until it blew over. I think most of them believed it would blow over.
+
 By midday I had seen maybe six families do it. Most of them didn't look at me. One woman looked at me hard, right at my face and then at the tablet in its groove, and then she pulled her little boy closer to her side and walked faster.
 
 The lamp-wick seller came through a little after that. He wasn't coming in with his tray of wicks the way he did every couple of weeks. He was going out, with his wife, and he had a sack over his shoulder and a rolled-up mat under his arm. He stopped at my counter because his wife had a basket of wicks to sell up the road, and that owed a copper. He counted it out onto the counter with his fingers shaking so bad that the copper rolled off the edge, and he had to bend down and pick it up out of the dust. He didn't look at me once. He set the copper down again, took his token, and went out under the arch with his eyes on the ground and his wife holding onto his sleeve.
@@ -40,6 +42,8 @@ It wasn't a question, and it wasn't the way the older guard had said it either. 
 
 He went back into the city. I looked at the smudge, and then I rubbed it off with my thumb, and my thumb came away gray.
 
+I didn't know who he wrote for yet. I knew he wasn't from the farming rights, because the farming rights only cared about coppers, and he hadn't asked about a single one. Somebody was paying a man with a clean tunic and a good tablet to walk around the city writing down who was leaving and who had known Stephen. I sat with that for the rest of the afternoon. I had always thought the marks in my wax didn't say anything about anybody. They were loads and coppers. But a man who knew how to read a gate could look at what went out and what came in and when, and he could start to work out a good deal more than that.
+
 On the eleventh day they opened the woodworker's house.
 
 I didn't know it was his house until I got there. I had walked past that shop every night for years on my way home, down the street that comes out of the lower market toward the dye works, and I had never once known whose it was. It was a low front with a wide door, and there was always sawdust out on the step and a smell of cut cedar coming out of it. I had probably heard him working in there a hundred times.
@@ -48,7 +52,7 @@ That evening there were people standing in the street in front of it. They were 
 
 Then they brought him out.
 
-There were four men with him, men from the Temple guard by the look of them, and two of them had him by the arms. They had tied his wrists in front of him with a cord. He had a cut over one eye that was still bleeding, and he was walking slow, the way an older man walks when he's been knocked down and gotten back up. His wife came out behind them crying, and one of the guards put his arm out and stopped her in the doorway.
+There were four men with him, men from the Temple guard by the look of them, and two of them had him by the arms. The Temple guard weren't soldiers. They were Levites mostly, the Temple's own men, who kept order in the courts and answered to the high priest, and when the council wanted somebody brought in, they were the ones who went and got him. They had tied his wrists in front of him with a cord. He had a cut over one eye that was still bleeding, and he was walking slow, the way an older man walks when he's been knocked down and gotten back up. His wife came out behind them crying, and one of the guards put his arm out and stopped her in the doorway.
 
 The man with the ink on his finger came out last. He had his tablet out of its case, and he was writing on it as he walked. He stopped in the street and looked around at the neighbors, one face at a time, and wrote something else.
 
@@ -82,6 +86,8 @@ Then he didn't close the board. He stood there with the charcoal in his fingers.
 
 He went back into the city. I didn't know whether he had done me a kindness or not, and I still don't.
 
+I went over it the rest of the afternoon. The offices were where the city's clerks kept their boards, the farming rights and the council's people and anyone else who needed something written down, all under one long roof. If somebody up there was asking about my evenings, then somebody up there had my name on something. And the clerk had told me so, which he didn't have to do. But he had also written down that they asked, off to the side of my numbers, where it would be there the next time anybody looked. I thought he was a man who wrote everything down so nobody could ever say he hadn't.
+
 Late that afternoon the door boy came through the arch.
 
 He came in from the road, on foot and dusty, and at first I didn't know him without the low door behind him and the step under him. He stopped at my counter and didn't put down any copper. He was breathing hard, like he had been walking fast.
@@ -109,6 +115,8 @@ I stood there a long time. The market was empty, and the awnings were all rolled
 Then I saw that I wasn't the only one watching it.
 
 There was a man sitting on a step farther down the street, on the same side as the lane, with his back against a wall and his knees up, the way the door boy used to sit. He wasn't sleeping. Every so often he turned his head and looked down the lane, and then he looked up and down the street, and then he went back to sitting. He was too far off to see his face. He never looked over at the oil seller's doorway. I don't think he knew I was there.
+
+I thought about the room down there, and the old man on the stool, and the girl picking at the knot in her sandal. I wondered if the wick seller had been going out of the city because of that room, and whether the woman with the baby had gotten out too. I wondered who had been taken that morning, the man whose wife heard them read the list. And I thought about the young man on the step, who had said they would take anybody who came down the lane now. He had walked all the way out to my gate to tell me that, when he could have let me walk into it. I hadn't thanked him.
 
 I stood there until my legs were stiff. Nobody went down the lane. Nobody came out of it.
 

@@ -54,6 +54,10 @@ The man with the stool came over from the shade then. He stood at the end of the
 
 He wrote that down. He waited to see if I'd say anything else, and I didn't, and he went back.
 
+I knew what in front of them meant. The clerk had dressed it up as a walk to the offices, but nobody sends two guards to walk a man up the street to count coppers. I had seen the woodworker come back with his face split and his ribs broken, and he was one of the ones they let go. I had seen the woman from the blue door walked up the potters' steps barefoot, and nobody had seen her since. And I had put my hand on the board's own man. I didn't think I'd be one of the ones they let go.
+
+I didn't make any plan. I want to say that plainly, because it would sound better if I had. I stood there and took the next copper.
+
 I took the next copper. It was a man I'd never seen before with a load of charcoal, and he was black to the elbows with it and he told me the price of charcoal had gone up and the toll should come down to match. I told him it didn't work that way. He paid me one copper at a time out of a rag, and every one of them left a black mark on my palm.
 
 All through the afternoon I took the coppers and made the marks and handed out the tokens. A man came through with a load of roof tiles, still pale from the kiln, and he set one on my counter for a second to show me they weren't cracked, and then he packed it away again. Two young men came in from the north with nothing and said they'd come to see the Temple, and the guards kept them out at the end of the arch past the time it took to tell them where it was. A man with a load of straw for the stables up by the fortress paid me and told me it was going to rain. It didn't.
@@ -120,7 +124,11 @@ Once I looked back. The gate was up on its slope behind me with the wall going o
 
 I turned round and went on.
 
-I'd been up this road before, but only as far as the first village, when I was a boy, walking behind my father to buy a goat from a man he knew there. My father had talked the whole way. I didn't remember anything he'd said. I remembered the goat wouldn't walk and he'd had to carry it the last part, swearing at it, and that I'd laughed so hard I had to sit down in the road. I didn't know the road past that village. I'd never had any reason to.
+It came to me then what I had left behind, and it came in no kind of order. The half loaf on the shelf. My blanket. The lamp I hadn't lit, full of oil. Four years of marks, and a stool, and a key I'd carried every day of those four years, and the name of a man with a contract, which was the only kind of name I'd had in that city since I was grown. None of it was much. It was all I had, and I had walked off from it in about the time it takes to drink a cup of water.
+
+I'd been up this road before, but only as far as the first village, when I was a boy, walking behind my father to buy a goat from a man he knew there. My father had talked the whole way. I didn't remember anything he'd said. I remembered the goat wouldn't walk and he'd had to carry it the last part, swearing at it, and that I'd laughed so hard I had to sit down in the road. I didn't know the road past that village. I'd never had any reason to. I knew where it went, the way everybody at the northern gate knew. It ran up through the hill country, past the towns where the farmers and the shepherds lived, and on into Samaria, where our people and the Samaritans had hated each other for longer than anybody could remember, and then up through Galilee, and from there a man could keep going all the way to Damascus if he had a reason and the legs for it. I had taken tolls off loads from every one of those places. I had never been to a single one of them.
+
+I had nine coppers. At the gate a copper bought a loaf, or two small ones if the baker liked a man. If I was careful and somebody gave me water, nine coppers was bread for a week or two. I didn't know what came after that, and I didn't let myself think about it yet.
 
 The fields on both sides were all stones and terraces, with the barley cut and gone, and the stubble was gray in the last light. Somewhere off to the right there were sheep being brought in, and a dog working them.
 

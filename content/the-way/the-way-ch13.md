@@ -10,6 +10,8 @@ The stone I was sitting on had been warm when I sat down on it, and now it wasn'
 
 Behind me the city was up on its hill with the wall around it, and there were lamps in it, hundreds of them, small, in the upper city and down through the lower market and along the top of the wall where the watch was. I could pick out the dark gap of my own gate, because there weren't any lamps in it. I couldn't pick out the dye works. It was down in the lower part somewhere, behind the market, in among all the other roofs.
 
+I sat there and tried to think like the board. A collector had walked off and left his key on the counter. Would they send men up the road after him at first light? I didn't think so, not for a toll man, not with a whole city of Stephen's people still to go through. But I had put my hand on their man, and I had walked off in front of the man with the stool while he wrote it down, and I didn't know how much that was worth to them. Every time something moved out on the road behind me I turned around to look.
+
 I didn't go back. I didn't get up and go back that night, and I didn't go back the next day, and I never went up that stair again.
 
 I heard later what happened after I left. I heard it from a man who worked in the offices, who had been there for some of it and had been told the rest by the men who had. He didn't know all of it. Where he didn't know a thing, he said so, and I'll say so too.
@@ -43,6 +45,8 @@ Then the heavy man asked the clerk a question. He asked him if I had ever been s
 "Not this morning either."
 
 The scribe wrote that down too. Nobody at the table said anything about it after that. They went on to the next thing, which was where I'd gone.
+
+I'd like to say I didn't care what the clerk thought of me. When the man told me that part, I found out I did. For four years that soft careful man was the only one who ever checked my work, and he had stood in front of Saul's board with the key in his belt and said not once, when it would have been a lot easier for him to say he'd always wondered about me.
 
 Then the offices sent the runner.
 
@@ -80,7 +84,9 @@ I didn't know any of that then. On the road that night I only knew what was in f
 
 The two of them went on into the village, and I stopped out at the edge of it where the first walls began, by a wall with an old olive tree leaning over it. A dog came out from between two of the houses and barked at me from a good way off, and when I didn't move it went back in. There were more dogs somewhere farther in, and lamps in a few houses still, and somebody's door shut. The two of them went in between the houses and I lost them.
 
-I stood there. The village smelled of cooking fires that had gone down to coals, and of goats, and of the dust that the day had left on everything. I didn't know if they had somewhere to go in there, people they knew, or if they'd walk straight through and go on in the dark. I didn't go after them to find out. I'd come as far behind them as I could without being with them.
+I stood there. The village smelled of cooking fires that had gone down to coals, and of goats, and of the dust that the day had left on everything.
+
+Out here a stranger was supposed to be taken in. It was in the Law, and every village I'd ever heard of kept it, that if a traveler sat down in the open place of a town at night, somebody would come and bring him home and feed him. But that was a traveler who could say where he was from and who his people were. I was a toll man from Jerusalem who had left his key on the counter, and anybody who took me in would have to remember my face when somebody came asking. I didn't want to be anybody's trouble yet. I didn't know if they had somewhere to go in there, people they knew, or if they'd walk straight through and go on in the dark. I didn't go after them to find out. I'd come as far behind them as I could without being with them.
 
 The road in front of the village was rutted deep from the carts in the rains, and the ruts had dried hard with sharp edges, and in the dark I kept putting my foot down into one or turning it on the edge of one. Twice I nearly went over.
 

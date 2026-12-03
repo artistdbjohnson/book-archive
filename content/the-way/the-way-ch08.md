@@ -22,6 +22,8 @@ They brought her out a little after that.
 
 I knew her face. She had been in both rooms, the storeroom by the lane and the lamp shop, and I had never said a word to her or heard her say one. In the storeroom she had sat near the front, and when the man on the stool talked about the widows, she had put her face in her hands. She was older than I'd thought. She was barefoot, the way a woman would be in her own house at night when somebody came in, and she had a shawl around her shoulders that somebody must have handed her on the way out. They had tied her wrists in front of her with the same kind of cord they'd used on the woodworker.
 
+I think she was one of the widows. I can't prove it, and I never learned her name. But she had put her face in her hands when the old man said there were women in that room who had eaten because of Stephen, and she lived alone in a little house with a girl who could have been a granddaughter, and nobody came out of that house to stand up for her but the girl. If I'm right, Stephen had carried bread down those same steps to her door, maybe a hundred times.
+
 She didn't make a sound. A girl about fifteen came running out of the house after her, crying, and one of the guards caught her and held her back by the arm. The woman turned around and said something to the girl, low, and the girl stopped pulling.
 
 The young man from the coats came out last. He pulled the blue door shut behind him, carefully, the way a man shuts his own door. Then he walked up the steps at the front of them all, and they brought the woman up behind him, and he went right past me again, close enough that I could smell the smoke from the torches on his cloak. I didn't move. I stood there with my hands at my sides.
@@ -38,6 +40,8 @@ I took it to the doorway where the light was and opened it. It was a list. There
 
 I read it twice to be sure. Then I folded it back up the way it had been and put it in my belt, in with my own coppers, and I walked home.
 
+I knew what it was, or I thought I did. It was the younger man's list of the ones who had been taken and the ones who had gone, the names he had said out loud the night before so the room could pray for them. He had dropped it or hidden it, and the guards had walked right past it. If they had found it, every name on there was somebody they could go and ask about, and every family of every name. I should have burned it. I didn't have a fire, and I didn't have a reason I could have given for carrying it either. A collector caught with a list like that in his belt wasn't a collector anymore.
+
 I didn't sleep much. I lay on the cot with my belt still on, and every time I turned over I could feel the papyrus crackle in it against my side. Down in the dye works yard somebody had left a vat uncovered, and the smell came up through the window all night, sour and strong.
 
 The woodworker came through the arch the next morning, a little after first light.
@@ -46,7 +50,9 @@ He came in from the north road, on foot, by himself. At first I didn't know him.
 
 He stopped at my counter. He didn't have anything to toll. He put his hand down flat on the wood, his hand with the two black fingernails, and leaned on it a little. There was a red line all the way around his wrist where the cord had been.
 
-"They let me go," he said. "Two days ago, right before they shut the gates. Some of us, not all." He breathed for a second. "I went out by the Sheep Gate so nobody I knew would see me, out to my brother's place up the road. I didn't want her to see my face like this. It didn't help any."
+"They let me go," he said. "Two days ago, right before they shut the gates. Some of us, not all."
+
+He didn't say what they had done to him in between, and he didn't have to. Anyone in the city knew how the council handled a man they wanted to scare more than they wanted to kill. They questioned him, and they had him beaten, and then they let him go with the marks still on him so his neighbors could see what it cost. The ones they kept were the ones they hadn't decided about yet. He breathed for a second. "I went out by the Sheep Gate so nobody I knew would see me, out to my brother's place up the road. I didn't want her to see my face like this. It didn't help any."
 
 "She's all right," I said. "Your wife."
 
@@ -91,5 +97,9 @@ He wrote that down too. Then he closed the board. "One more day," he said.
 I walked out past the doorkeeper and his pomegranate and down the steps into the street.
 
 I knew whose man the man with the ink was. I had watched him show his tablet to the young man from the coats at the end of the woodworker's street, and I had watched him stand by the night before while the young man from the coats went through two doors. So that was his name. Saul. I said it once to myself, walking, to hear it.
+
+The rest of what I know about him came in pieces over the next weeks, at the counter and on the road, and some of it I'm still not sure of. He was a Pharisee, one of the strict ones who kept every part of the Law and wanted everyone else to keep it too. He wasn't from Jerusalem. He had come from somewhere up the coast to study under one of the great teachers at the Temple, and people said he was the best student that teacher ever had. And the high priest had given him the right to go into any house he wanted and take out anyone who belonged to Stephen's people. That was the board the man with the ring meant. The offices only wanted their crossing. Saul wanted names.
+
+One more day. I had one more day to find a copper I never took and a mark I never made, and to give them the scarred guard's name, or the basket woman's. I wasn't going to do any of it, and I knew it before I got to the bottom of the steps. So it wasn't a day to put anything right. It was a day to wait for whatever came next.
 
 I went home through the lower market. When I came to the woodworker's shop, there was a lamp lit inside, and the door with the leather strip on its hinge was pulled almost shut. I could hear a mallet. It was going slow, a few taps, and then a stop, and then a few taps again, the way a man works when he has to rest between them. I stood in the street and listened to it until it stopped for longer than the other times. Then it started again, and I went on home.

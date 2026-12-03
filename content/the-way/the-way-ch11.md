@@ -16,6 +16,10 @@ When the light started to go, I locked up and put the leftover tokens in my pouc
 
 I started the long way, round the far side of the lower market, but I didn't turn down the hide sellers' street. I went up the other way instead, through the streets behind the cloth market, where I didn't have any business being and hadn't walked since I was a boy. I walked slow. I wasn't looking for a door. I didn't know what door I'd be looking for. I was listening.
 
+I couldn't have told anybody what I wanted from them. I hadn't taken their cup, and I didn't know if I believed a word of what Stephen had died saying. But every evening since the lamp shop I had walked home and sat in my room with that scrap of papyrus in my belt, and the room had felt smaller every night. The only place in the city where anybody had looked at me without wanting something from me was in one of their rooms. I think that was most of it.
+
+Stephen and I used to run these streets when we were small, on the way to the school by the synagogue where the old teacher beat the Law into us with a stick. There was a corner back there where we used to stop and buy one honey cake and split it, and I went looking for it without meaning to. The cake seller was gone. There was a man selling sandals there now.
+
 It was the hour when everybody was eating, and the streets back there were narrow and close, so I could hear into every house I went by. I heard a man and his wife arguing about her mother. I heard children being told to sit down. Somewhere a woman was calling a boy's name over and over out of a window, and nobody was answering her. I heard a pot go over and somebody laugh at it. Farther up, an old man was sitting on a basket on his step shelling beans into his lap in the last of the light, and he dropped the empty pods down into the gutter one at a time, and he didn't look up at me when I went past. In one courtyard I heard somebody singing a song about a girl from the hill country, badly, and somebody else telling him to stop.
 
 I walked those streets until it was full dark. I went down one and up the next one. I didn't hear anything, and I started to think I'd been a fool, and that they were somewhere on the other side of the city, or nowhere at all. When the lamps started going out behind the shutters, I went home and lay down in my room and listened to the dye works men putting the covers on the vats.
@@ -58,6 +62,8 @@ He looked at me a little longer. "If they start following you home," he said, "d
 
 He nodded and went back. The old woman stayed by the door with her hand on the bar.
 
+I never did learn his name. He wasn't one of the twelve men who had walked with their teacher in Galilee. Those had stayed in the city when everyone else scattered, and people said the council left them alone for now because the crowds still loved them. The younger man was one of the ones underneath them, who kept the rooms going and moved them and knew who had been taken. He was younger than me, and he looked like he hadn't slept in a month.
+
 It was a bigger room than the lamp shop, a family's upper room with mats on the floor and a couple of chests along the wall and a loom pushed back into one corner with a half-made blanket still on it. There were maybe twenty-five people. I knew some of the faces. The woodworker's wife was there, near the front. And sitting next to her, with his back against a chest and one hand pressed against his side, was the woodworker. His face had gone mostly yellow now, and his eye was open.
 
 There was a place on the mat by the wall near the door, where somebody had moved over. I stood by the door with my back to the wall at first. Then I looked at that space on the mat, and I sat down in it.
@@ -68,7 +74,7 @@ They had already broken the bread before I came in. It had gone all the way roun
 
 When the cup had gone all the way round, the younger man stood up at the back.
 
-He said some things about Stephen first. He didn't say much. Then he said some of the people from the lamp shop had got out of the city in time, and the woman from the blue door hadn't. He said some from the other rooms were in the hands of the council now, and he said he wanted to say their names, so that everybody there would know who to remember. He started saying names. He had them in his head. He said seven or eight that I didn't know, and every time he said one, somebody in the room would say something back, low, or put their hand over their face.
+He said some things about Stephen first. He didn't say much. Then he said some of the people from the lamp shop had got out of the city in time, and the woman from the blue door hadn't. He said some from the other rooms were in the hands of the council now, and he said he wanted to say their names, so that everybody there would know who to remember. He started saying names. He had them in his head. Nobody had heard anything from most of them since they were taken. They were in a cell under one of the council men's houses, or they had been beaten and turned out and gone straight out of the city without coming home, or they were somewhere worse. Nobody knew which, and that was why nobody in the room made a sound when he said each one. He said seven or eight that I didn't know, and every time he said one, somebody in the room would say something back, low, or put their hand over their face.
 
 I waited until he was done. Then I reached into my belt and took out the scrap of papyrus.
 
@@ -94,7 +100,7 @@ They sang a psalm. I sat there while they sang it. Then they started going out i
 
 The woodworker stopped by me on his way out. He couldn't bend down very well, with his ribs, so he stood there over me, and his wife stood behind him.
 
-"The chair's almost done," he said. "Two more days." He breathed. "Then we're going north. My brother's got people up there." He didn't say where, and I didn't ask him. I didn't want to have it in my head. Then his wife touched his arm, and they went out.
+"The chair's almost done," he said. "Two more days." He breathed. "Then we're going north. My brother's got people up there." He didn't say where, and I didn't ask him. I didn't want to have it in my head. I had seen what they did to his face to find out what was in his. Whatever I didn't know, nobody could get out of me. Then his wife touched his arm, and they went out.
 
 When it was my turn, the old woman looked down the stair and nodded at me. She didn't say anything to me, and I didn't say anything to her. I went down the stair and out of that lane and back through the streets behind the cloth market, and home past the dye works, where the covers were on the vats and nobody was about. I lay down in my clothes on top of my blanket with my sandals off by the door, and I didn't sleep until the dye works men came back to take the covers off.
 

@@ -32,6 +32,8 @@ He told it low, crouched there with his arms round his knees, and the others lis
 
 He said he'd come out of the city three days before, and they'd laid up through the Sabbath and come on again when it was out. He said Saul had been to the high priest. He said Saul had asked him for letters, and the high priest had given them to him, letters to the synagogues in Damascus, saying that if Saul found any of Stephen's people there, men or women, he could bring them back to Jerusalem bound. He said everybody in the lower market was talking about it. He said Saul was getting a party together to go.
 
+Damascus was a big old city up past Galilee, on the far side of the mountains, a good week's walk from Jerusalem or more. It wasn't even in our country, and the high priest had no say there over anybody except our own people in the synagogues, and only as much as they would give him. There were a lot of our people in Damascus, though, merchants and their families, and I had taken tolls off their loads for years. If some of Stephen's people had run that far, I could see why. Nobody would have thought anyone would follow them there.
+
 "Damascus," the girl's father said. "That's a long way."
 
 "That's what I thought," the door boy said. "Then I thought, he's not going to go all that way and not look on the road."
@@ -45,6 +47,8 @@ Nobody said anything to that.
 "I don't know," he said. "That's what people are saying."
 
 I don't know if it was true either. Nobody I met ever saw one of those other letters. But on that road, that week, it didn't matter whether it was true. Everybody had heard it.
+
+I lay there with my head on the skin and thought about it. The road we were on was the road to Damascus. It was the same road, all the way up. Everyone who had left the city to get away from Saul's lists was walking north on it, and now Saul was coming up behind us with papers, at his own pace, on a horse or a mule probably, which was faster than a man with broken ribs. I had left his board behind me thinking I was getting away from it. All I had done was get a few days ahead of it.
 
 The door boy said that was why they'd been walking at night. They'd come up out of the city in the dark and gone round the first town by the fields, and they'd slept the day in a dry streambed under some rocks, and come on again at dusk. He said there were others doing it. He said there were little lots of people all along the road, going north at night and lying up in the day, and he'd passed some and been passed by some, and nobody asked anybody's name.
 
@@ -69,6 +73,8 @@ I didn't want to say anything. I sat there against the wall with my knees up, an
 "How does a gate look at people?" he said.
 
 I thought about it. I'd never had to say it out loud.
+
+I knew what they were asking. For four years I had been the one at the counter that people had to get past. I knew every way a man tried to slip a load through without paying, because I had caught most of them, and I knew what made a guard look twice. Now they wanted me to tell them how to get past somebody like me. It felt like a kind of stealing, even after everything. I sat there and felt it, and then I looked at the woodworker's gray face in the coal light and started talking.
 
 "A gate doesn't look at people," I said. "It looks at loads. That's what it's for. People go through free. Nobody gets paid for looking at people."
 
@@ -125,6 +131,8 @@ He sat back down. The woodworker sat with his eyes shut and his hand on his side
 We waited by the side of the road under the wall until there were loads backed up out of the arch into the road, oil and grain and a man with a string of mules carrying timber, and the collector was shouting at the timber man about the length of his beams.
 
 Then we went.
+
+I had told them it would work. Sitting there on the bank, I could see all the ways it might not. A watchman who was new and still looked at everything. A collector who knew vine cuttings didn't sell in his market. The woodworker's face, which still looked like somebody had hit it, because somebody had. If they stopped us, I would be the man who had walked these people into it, and I would have done it with my own gate's tricks.
 
 We went in behind a donkey loaded with oil jars, the man with the basket first, and his wife with the girl, and then the woodworker and his wife, walking slow, and me last. I didn't look at the watch. I looked at the donkey's back end. Out of the side of my eye I saw one of the watchmen look at the woodworker, at his face and the way he was walking, and I saw him start to take a step. Then the timber man threw one of his beams down off the mule onto the stones of the arch to show how long it was, and the noise of it went off the walls like a door slamming, and the watchman turned round to see.
 

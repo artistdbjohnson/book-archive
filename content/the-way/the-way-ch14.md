@@ -26,6 +26,8 @@ That was all he said. He lay back down.
 
 I went over. There were maybe eight or nine of them along the wall, lying on cloaks and mats, with their bundles under their heads or against the wall behind them. Some of them were asleep and some of them weren't. There was a man with two half-grown sons and a pile of pots in a net next to them. There was a woman with a baby asleep on her chest, and a man who might have been her husband or her brother, sitting up with his back to the wall and his knees up. There was the old man. And at the far end there was somebody all wrapped up in a cloak with his face covered, who never moved the whole night.
 
+Little villages like that didn't have an inn. A traveler who got caught out after dark slept in the open place by the well, where the village could see him and nobody had to let him inside, and in the morning he went on. I'd heard men at my counter complain about it for years, sleeping on the ground three nights running between one town and the next. I'd never pictured it until I was standing there.
+
 There was a space between the old man and the man with the sons. I sat down in it with my back to the wall.
 
 The wall was warm. The heat of the day was in it the same as in all the others, and I could feel it through my tunic all down my back, and it felt good, after the stone on the road.
@@ -62,6 +64,8 @@ The man with the sons was still awake. I could tell by his breathing. Later he s
 
 Nobody said anything after that.
 
+The next day was the eve of the Sabbath, and he was right to think about it. From sundown on, a man wasn't supposed to travel any farther than a short walk, about the distance from my gate to the upper market, so wherever a family was when the sun went down on the sixth day, that was where they stayed until the next night. If I hadn't found a place to stop by then, I would be keeping it in a ditch. I lay there and tried to count how far I could get, and I had no idea. I didn't know the road well enough to count anything on it.
+
 My belt felt wrong. It was light on the left side, where the pouch had hung every day for four years, and the knot of the belt sat different without the strings of it tied in. Twice while I sat there I put my hand down to that side to feel for it, before I remembered. Then I made myself leave my hand in my lap.
 
 I lay down. There wasn't anything to lie on except the ground, which was beaten earth and stones, and I lay on my side with my back to the wall and the skin under my head. The ground was harder than I'd thought it would be. I'd slept on a cot every night since I was a boy. I moved round to find a way to lie on it that didn't hurt, and there wasn't one, and after a little I stopped looking for it.
@@ -80,6 +84,8 @@ I'd lived my whole life in the city, and I'd never been anywhere at night with t
 
 I lay there by the wall and I kept hearing it.
 
+I thought about morning at the gate, too. I couldn't help it. I pictured the clerk coming out at first light with the two guards, and the key on the wood, and I tried to see his face when he saw it, and I couldn't. I wondered if they'd go to my room. I wondered if the scarred guard would tell them anything, and I figured he wouldn't, because he never had. I wondered where the woodworker and his wife had gotten to, whether they were lying against some wall like this one a little way up the road or whether they'd been taken in. I didn't know any of it, lying there. I only know some of it now because I was told.
+
 There wasn't any cart. There wasn't any stone. I knew there wasn't. I was a long way up the road in the dark in a village whose name I didn't know, lying on the ground with strangers, and that stone was back under my arch with nobody counting anything over it. But every time I started to go to sleep, I'd hear a wheel go over it, the two knocks, and I'd come awake again and lie there listening, and there wasn't anything to listen to.
 
 It happened three or four times. Then it stopped happening.
@@ -88,7 +94,7 @@ I don't know when I went to sleep. I didn't think I would at all. The last thing
 
 I woke up once in the night. I didn't know where I was. I lay there with my eyes open, looking up at more stars than I'd ever seen over the city, and I couldn't think what room I was in, or why the ceiling was gone, and then I could. I knew where I was. I lay there.
 
-Down the wall the man who'd been sitting up with the woman and the baby was still sitting up. I could see him against the sky. He had his knees up and his arms on his knees, and he was looking at the street. He saw me move, I think, because he turned his head toward me. Neither one of us said anything. After a little I put my head back down on the skin.
+Down the wall the man who'd been sitting up with the woman and the baby was still sitting up. I could see him against the sky. He had his knees up and his arms on his knees, and he was looking at the street. I knew what he was doing, because I had done it from behind a counter for four years. He was watching the one way in. If anyone came down that street in the dark with a torch, he would be the one to see it first and wake her, and they might have the time it takes to grab a baby and run down a lane. That was all a man could do out there, I was starting to learn. Watch, and wake somebody. He saw me move, I think, because he turned his head toward me. Neither one of us said anything. After a little I put my head back down on the skin.
 
 The next time I woke up, it was gray. The man with the sons was already up and tying the net of pots onto his back, and the boys were stamping their feet and yawning. The old man was sitting up eating something out of his bag. The wrapped-up one at the end of the wall was gone. I never saw his face.
 

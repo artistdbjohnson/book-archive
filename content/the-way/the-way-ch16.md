@@ -28,6 +28,8 @@ There was a man behind the counter. He was about my age, maybe a little younger,
 
 I stood in the road and watched him do all that, and I didn't know I'd stopped until she touched my arm.
 
+I had been about his age when I took mine. I was twenty and big and I could read and count, which a lot of men in the lower city couldn't, and I had been carrying sacks in the grain market for three years for a wage that barely paid for my bread. A man who worked for the farming rights saw me settle an argument over a scale one day without anybody getting hurt, and he asked me if I could keep a count straight and sit still. The contract paid better than anything I had ever been offered. My father didn't speak to me for most of a month after I signed it. A toll man was a toll man, he said, no matter how honest his count was, and good families didn't sit at the same table with one. I told him a man couldn't pay rent with a good name. It was the same thing I used to throw at Stephen on the roof, turned around a little, and I was proud of it at the time.
+
 There were two town watchmen on the gate, with staves and no spears, sitting on the stone bench in the shade. They looked at everybody coming in, but they didn't stop most of them. When we came up, one of them got up and stood in the way. He wasn't rough about it. He stood there and looked at the three of us.
 
 "Where from?"
@@ -43,6 +45,8 @@ He looked at the woodworker, at the way he stood, and at his face. He looked at 
 "There's a lot of you," he said. "Coming up from there."
 
 None of us said anything. He moved out of the way and sat back down on the bench.
+
+It didn't surprise me that he knew. News went up a road faster than any one man could walk it. Every load that came through my gate brought something with it besides goods, a price going up somewhere, a wedding, a fight, a man who died, and by the time the load got to me the news had already gotten there. Half a day north of the city, a town watchman had already heard that people were coming up from Jerusalem, and probably why, and he had sat on that bench and watched us come the whole way up the hill.
 
 The man at the counter didn't look up at us. We owed nothing. We came through the arch past him, close enough that I could see the marks on his tablet, rows of them in a groove of wax, the same as mine, and the iron box, and the chain. The box was newer than mine. The chain was the same.
 
@@ -87,6 +91,8 @@ I went and stood by the well with my loaf in my hand. I had a drink out of the s
 From inside, I could see the counter side on, the man on his stool, the box, the chain round the post. A load came through, oil jars on a donkey, and he did it all over again. He looked, said the price, took the copper, dropped it in, closed the box, made the mark, gave the token. He was quick at it. He'd done it a lot of times.
 
 The next one was a man with two baskets of cheese, and the collector knew him. They talked a little, and laughed, and the man paid, and the collector gave him a token, and I watched him make the mark. He made it smaller than the others. I didn't know if that meant anything at his gate. At mine it would have.
+
+That was the thing about sitting on that stool. Everybody who came up to the counter had to stop for the man on it, and a lot of them had to be nice to him, and it was easy to start thinking that meant something. It didn't. They were being nice to the box. I had figured that out in my first year and forgotten it about every week after.
 
 Then, a little after, the road outside went empty, and he got up off his stool and stretched, and said something to the watchmen on the bench, and one of them laughed. He went off round the side of the arch, through a little door in the wall there, and didn't come back.
 

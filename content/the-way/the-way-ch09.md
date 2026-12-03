@@ -32,11 +32,13 @@ He breathed out through his nose and looked at the street. "Then I can't help yo
 
 I stood there after he was gone with my hand on the box. He had come down without his board, so there wouldn't be any mark of it anywhere that he'd come at all. I thought about that for the rest of the afternoon.
 
+I thought about what he'd offered, too. It would have been easy. One copper out of my own belt, one scratch in the wax on the right line, and nobody alive could have told it from a real one. But I had made every mark in that tablet for four years, thousands of them, and every one of them meant a man had stood at my counter and paid. That was the one thing about me nobody at that gate could argue with. People could hate a toll man all they wanted, but they couldn't say my count was wrong. If I put a mark there that said she paid, then the first lie in that tablet would be mine, and I'd have told it to keep my stool.
+
 I locked up when the light went, and I walked home through the lower market. At the woodworker's shop the door was pulled almost shut, and there was a lamp lit inside, and I could hear a scraping sound, slow, like somebody working at something with the edge of a chisel. I didn't stop.
 
 I didn't go down the street of the potters. From my own turn I could see the top of the potters' steps, and there wasn't anybody standing there anymore.
 
-At home I lay down on the cot with my clothes on. Nobody came for me that night. Every time somebody went by in the street below, I listened until the footsteps were gone, and then I listened to the dye works, and then somebody else went by.
+At home I lay down on the cot with my clothes on. I had thought about running. I could have walked out the north road at first light with my own coppers in my belt, the same as the families with their bedding. But a collector who ran the night before Saul's board was as good as a man who confessed, and they had my name and my father's name, and I didn't know what they would do with those if they couldn't have me. So I stayed. I lay there and pictured the woodworker's face, the yellow and green going out from the middle, and I tried to think what a man says when they've got him in a room with a list. Nobody came for me that night. Every time somebody went by in the street below, I listened until the footsteps were gone, and then I listened to the dye works, and then somebody else went by.
 
 They came on the twenty-fifth day, a little after the third hour.
 
@@ -45,6 +47,8 @@ The morning before that was ordinary. A woman came in with a basket of lentils o
 I saw them coming down the street from the city, and I knew who they were before they got to me, because the people in the street were stepping out of their way. There were three of them, with four men from the Temple guard behind them. I had never seen any of the three before. The one in front was an older man, thin and stooped, with a bald head spotted brown from the sun, carrying a big wax board in a wooden frame with handles on it, so big he had to hold it out in front of him with both hands. Behind him there was a younger man with a stool and a case of styluses, and next to him a heavy man in a good striped cloak, with a ring on almost every finger, who walked with his hands behind his back.
 
 The man with the ink on his finger came out of the shade to meet them. He didn't say anything to me. He said something to the heavy man, and the heavy man nodded, and the man with the ink went back to the shade and stood there. He didn't come any closer the whole time they were there. He kept his right hand tucked into the front of his belt with the sleeve pulled down over it.
+
+Saul wasn't with them. I looked for him, and I think I was glad, and I'm not sure why. The heavy man was the one in charge. I never learned his name either, only that he was one of the men who did the talking for the high priest's side when something needed doing out in the city.
 
 The man with the stool set it down at the end of my counter, and the old man sat down on it and laid his big board across his knees. He opened it. One side had writing on it already, small and close, and the other side was clean.
 
@@ -104,6 +108,8 @@ The heavy man waited. When I didn't say anything, he tipped his head at the old 
 
 That was how it went. I answered what I could answer with the count, and I didn't answer the rest. Every time I didn't answer, the old man wrote anyway. He didn't leave a single place empty on that board. Wherever I had said nothing, he put something. I could see the side of it from where I stood, and I could see the lines filling up, and I couldn't read them upside down and that close together, and I don't know to this day what he wrote in those places.
 
+That was the part that got to me. I had always thought keeping quiet was a kind of safety. If a man doesn't say anything, there's nothing to hold against him. But that old man didn't need me to say anything. Every time I kept my mouth shut, he wrote down what my silence looked like to him, and whatever he wrote was going to be what I said, as far as that board was concerned. I was standing right there, and they were writing me without me.
+
 A load came up behind them while they were there, a man with two donkeys loaded with straw, and he stopped back in the street and waited with his eyes down until they were done. Out on the road behind him, a few more loads stopped and waited too. The date seller had quit calling. I hadn't noticed when.
 
 "You knew the one they stoned outside the wall," the heavy man said.
@@ -144,7 +150,7 @@ He didn't ask again. I gave him his token and made his mark, the first one after
 
 The big man in the brown cloak was still standing in the shade by himself. He stayed there the rest of the day.
 
-The afternoon went slow. The loads came, and I took them. The woman with the lentils came back out through the gate with her empty basket and the baby asleep now, and she went past my counter on the far side, by the post, without looking over. A man who had paid me every week for three years with a joke about my father's nose paid me without any joke at all and went in.
+The afternoon went slow. The loads came, and I took them. The woman with the lentils came back out through the gate with her empty basket and the baby asleep now, and she went past my counter on the far side, by the post, without looking over. A man who had paid me every week for three years with a joke about my father's nose paid me without any joke at all and went in. He had known my father from the market, back when I was small, and that joke was the only thing he ever said to me. I had never liked it much. I missed it the second he didn't make it.
 
 When the light started to go, I took the tablet out of its groove and looked at it. Every load was there, and every copper. I put the leftover tokens in my pouch and the key in after them, and I locked the box. The big man in the brown cloak watched me do all of it from the shade.
 

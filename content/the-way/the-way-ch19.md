@@ -28,6 +28,8 @@ He said he could. He couldn't, the first time. The second time we got him up bet
 
 It was her husband's house. It was a good way up, on the left, a house with a courtyard in front and a wall round it and a wide gate, and as soon as we came in at the gate I could smell it. Oil. The whole place smelled of olive oil, old oil, strong enough that I could taste it in the back of my throat. There was a press in a shed on one side of the courtyard, a big round stone basin with a stone wheel standing up in it on its edge, and a long beam going back into the wall for the pressing, and the ground all round it was dark and shiny, soaked through with years of oil. There were jars standing in a row along the wall, big ones, stoppered, taller than the boy who came out of the house to see who it was.
 
+I had taken tolls on oil every day for four years, and I had never once seen where it came from. I knew how it worked from men at my counter. At harvest they crushed the olives under that stone wheel, with a donkey walking it around and around the basin, and then they packed the mash into flat baskets and stacked them under the beam, and hung stones off the end of it to squeeze the oil down into a pit. The first oil out was the best, and that was what came through my gate in the sealed jars for the rich houses. I had always thought of it as so much a jar. Standing in that courtyard, it smelled like somebody's whole year.
+
 The woman put her water jar down and called into the house, and a man came out. He was a big man about fifty, with a round belly and thick arms and a short black beard, and his tunic was dark down the front with oil. He looked at the woodworker hanging between us. He looked at his wife.
 
 "From the road," she said. "He's sick."
@@ -37,6 +39,8 @@ The woman put her water jar down and called into the house, and a man came out. 
 "Yes," the woodworker's wife said.
 
 He looked at her, and at me, and at the woodworker, and he didn't ask anything else.
+
+He knew what it meant, I think. By then every village on that road had seen people coming up from Jerusalem with bundles, and every one of them had heard why. A man who took in somebody from the city that month was taking in whatever came up the road after him. I watched him decide it. It didn't take him long.
 
 "Put him in there," he said, and pointed at a door. "There's a mat." He turned to his wife. "Get him water."
 
@@ -125,5 +129,9 @@ He went in and pulled the door to behind him.
 I went over to the press shed and found the mat, rolled up on a shelf beside the beam, and I unrolled it on the floor beside the basin, where the stone was still warm from the day. Everything smelled of oil. The floor was slick under my sandals, and then I took them off. It was the first time since the night I left the city that I'd taken them off to sleep. I put them by my head.
 
 I lay down on my back. Through the door of the shed I could see the courtyard, and the lamp on the step burning down, and the dark doorway of the storeroom across the way. I could hear him in there. I could hear him breathing, in and out, slow, and her voice once, saying something low, and then nothing but the breathing.
+
+I lay there and thought about the day. The man hadn't asked us anything, and he had fed us first, before his own boy had finished. I had held out a copper to him the way I would have at any counter, because that was the only way I knew to make things even, and he had looked at it like it was something I'd stepped in. I didn't know yet what to do with people who wouldn't take a copper. All my life, paying was how I kept from owing anybody.
+
+I thought about the woodworker's side, too, and whether a day lying on a mat would do anything for it. I didn't know enough about broken ribs to say. I knew men at the gate who had cracked one falling off a load and walked around with it for a month, cursing. I also knew he was older than those men, and he had walked four days on it, and he hadn't eaten much in two.
 
 I lay and listened to it for as long as I was awake. He didn't stop once.
