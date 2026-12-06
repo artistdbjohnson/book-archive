@@ -381,6 +381,21 @@ body.reader-open{overflow:hidden}
 .d-cover{display:block;width:min(220px,58vw);aspect-ratio:5/8;margin:0 0 20px;border-radius:3px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.12),0 10px 28px rgba(0,0,0,.14);background:var(--paper)}
 .d-cover img{display:block;width:100%;height:100%;object-fit:cover}
 .d-cover .cv-light{display:var(--cover-light)}.d-cover .cv-dark{display:var(--cover-dark)}
+.book-card.has-cover{padding:0;background:var(--paper);aspect-ratio:5/8}
+.book-card.has-cover .card-cover{position:absolute;inset:0;display:block}
+.book-card.has-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.book-card.has-cover .cv-light{display:var(--cover-light)}
+.book-card.has-cover .cv-dark{display:var(--cover-dark)}
+.row-cover{position:relative;flex:0 0 36px;width:36px;height:58px;border-radius:2px;overflow:hidden;background:var(--paper);box-shadow:0 0 0 1px var(--line)}
+.row-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.row-cover .cv-light{display:var(--cover-light)}
+.row-cover .cv-dark{display:var(--cover-dark)}
+.compact-row{align-items:center}
+.cover-dl{margin-top:16px;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.cover-dl-label{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.cover-dl a{font-size:13px;color:inherit;text-underline-offset:3px}
+.d-cover a{display:block;color:inherit}
+
 .d-covers{display:flex;gap:14px;align-items:flex-start;margin:0 0 20px}.d-covers .d-cover{margin:0;width:min(200px,43vw);overflow:visible;box-shadow:none;background:none;border-radius:0}.d-covers .d-cover img{height:auto;aspect-ratio:5/8;border-radius:3px;box-shadow:0 1px 2px rgba(0,0,0,.12),0 10px 28px rgba(0,0,0,.14);background:var(--paper)}:root[data-theme="dark"] .d-covers .d-cover{box-shadow:none}:root[data-theme="dark"] .d-covers .d-cover img{box-shadow:0 0 0 1px rgba(239,232,216,.1),0 10px 28px rgba(0,0,0,.5)}.d-covers figcaption{margin-top:8px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted,#6b6b6b)}
 :root[data-theme="dark"] .d-cover{box-shadow:0 0 0 1px rgba(239,232,216,.1),0 10px 28px rgba(0,0,0,.5)}
 a.btn{display:inline-flex;align-items:center}
