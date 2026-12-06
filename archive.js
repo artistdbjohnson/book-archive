@@ -837,19 +837,22 @@ function screenplayUnits(text){
   });
   return units;
 }
-function pushListenBlock(words, paras, chapterIndex, text, kind){
+function pushListenBlock(words, paras, chapterIndex, text, kind, flush){
   const tokens=String(text||'').match(/\S+/g)||[];
   if(!tokens.length) return;
   const pi=paras.length;
   tokens.forEach(tok=>{
     words.push({text:tok, i:words.length, pi:pi, chapterIndex:chapterIndex});
   });
-  paras.push({pi:pi, chapterIndex:chapterIndex, kind:kind||''});
+  paras.push({pi:pi, chapterIndex:chapterIndex, kind:kind||'', flush:!!flush});
 }
 function spClass(base, kind){
+  if(kind==='head') return base+' ch-head';
+  if(kind==='brk') return base+' sc-brk';
   if(kind==='slug'||kind==='action'||kind==='cue'||kind==='dialogue'||kind==='paren'||kind==='trans') return base+' sp-'+kind;
   return base;
 }
+const SCENE_BREAK_RE=/^(?:(?:\*\s*){3,}|-{3,}|_{3,}|#|\u2042|~)$/;
 function buildListen(book){
   const words=[], paras=[];
   const screen=!!(book && book.role==='screenplay');
@@ -861,7 +864,19 @@ function buildListen(book){
       screenplayUnits(raw).forEach(u=>pushListenBlock(words, paras, entry.i, u.text, u.kind));
       return;
     }
-    raw.split(/\n\n+/).filter(Boolean).forEach(block=>pushListenBlock(words, paras, entry.i, block, ''));
+    const blocks=raw.split(/\n\n+/).map(b=>b.trim()).filter(Boolean);
+    const headNorm=t=>String(t||'').replace(/^#+\s*/,'').replace(/\s+/g,' ').trim().toLowerCase();
+    const label=headNorm(entry.ch.label);
+    let prev='';
+    blocks.forEach((block,bi)=>{
+      let kind='';
+      if(bi===0 && label && headNorm(block)===label) kind='head';
+      else if(SCENE_BREAK_RE.test(block)) kind='brk';
+      /* trade-book rule: first paragraph after a heading or scene break (or a chapter with no heading line) is flush left */
+      const flush=!kind && (bi===0 || prev==='head' || prev==='brk');
+      pushListenBlock(words, paras, entry.i, block, kind, flush);
+      prev=kind;
+    });
   });
   return {words:words, paras:paras};
 }
@@ -952,14 +967,18 @@ function renderScroll(){
   listen.words.forEach(w=>{ (byPara[w.pi]=byPara[w.pi]||[]).push(w); });
   let last=-1;
   inner.innerHTML=listen.paras.map(p=>{
-    let head='';
+    let head='', anchor='';
     if(p.chapterIndex!==last){
       last=p.chapterIndex;
-      const label=chapterTitle(p.chapterIndex);
-      head='<div class="chapter-label" id="ch-'+p.chapterIndex+'" data-ch="'+p.chapterIndex+'">'+escapeHtml(label)+'</div>';
+      if(p.kind==='head') anchor=' id="ch-'+p.chapterIndex+'" data-ch="'+p.chapterIndex+'"';
+      else{
+        const label=chapterTitle(p.chapterIndex);
+        head='<div class="chapter-label" id="ch-'+p.chapterIndex+'" data-ch="'+p.chapterIndex+'">'+escapeHtml(label)+'</div>';
+      }
     }
     const words=(byPara[p.pi]||[]).map(w=>'<span class="w" data-i="'+w.i+'">'+escapeHtml(w.text)+'</span>').join(' ');
-    return head+'<p class="'+spClass('scroll-p', p.kind)+'">'+words+'</p>';
+    const cls=spClass('scroll-p', p.kind)+(p.flush||head?' sc-first':'');
+    return head+'<p class="'+cls+'"'+anchor+'>'+words+'</p>';
   }).join('');
   paintMarks();
 }
@@ -995,10 +1014,11 @@ function chapterTitle(index){
   const ch=readerBook&&readerChapters(readerBook)[index];
   return ch&&ch.label?ch.label:chapterLabel(index||0);
 }
-function pageHtml(label, text, showLabel, kind, cont){
-  const cls=[spClass('', kind).trim(), cont?'pg-cont':''].filter(Boolean).join(' ');
+function pageHtml(label, text, showLabel, kind, cont, flush){
+  const cls=[spClass('', kind).trim(), cont?'pg-cont':'', (flush&&!cont)?'pg-first':''].filter(Boolean).join(' ');
   const attr=cls?(' class="'+cls+'"'):'';
   const body=String(text||'').split(/\n\n+/).filter(Boolean).map(p=>'<p'+attr+'>'+escapeHtml(p)+'</p>').join('');
+  if(kind==='head') showLabel=false;
   return (showLabel?'<div class="pg-label"><span>'+escapeHtml(label)+'</span></div>':'')+(body||'<p>\u2014</p>');
 }
 function pageCapacity(){
@@ -1011,6 +1031,7 @@ function pageCapacity(){
   let lh=parseFloat(cs.lineHeight);
   if(!lh || !isFinite(lh)) lh=(parseFloat(cs.fontSize)||16)*1.6;
   const content=Math.max(0, h-padT-padB);
+  reader.style.setProperty('--page-h', content+'px');
   return {w:w, h:h, lh:lh, limit:padT+padB+content};
 }
 function emptyPage(){
@@ -1029,7 +1050,8 @@ function paragraphBlocks(){
       startWord:ws[0].i,
       endWord:ws[ws.length-1].i,
       showLabel:!seen[p.chapterIndex],
-      kind:p.kind||''
+      kind:p.kind||'',
+      flush:!!p.flush
     });
     seen[p.chapterIndex]=1;
   });
@@ -1052,7 +1074,7 @@ function paginate(book){
   const blocks=paragraphBlocks();
   if(!blocks.length) return emptyPage();
   const cap=pageCapacity();
-  const asPage=b=>({label:b.label, html:pageHtml(b.label, b.text, b.showLabel, b.kind), startWord:b.startWord, endWord:b.endWord, chapterIndex:b.chapterIndex});
+  const asPage=b=>({label:b.label, html:pageHtml(b.label, b.text, b.showLabel, b.kind, false, b.flush), startWord:b.startWord, endWord:b.endWord, chapterIndex:b.chapterIndex});
   if(!cap) queuePageFill();
   if(!cap) return blocks.map(asPage);
   if(document.fonts && document.fonts.status!=='loaded'){
@@ -1069,10 +1091,10 @@ function paginate(book){
   const fits=html=>{ probe.innerHTML=html; return probe.offsetHeight<=cap.limit; };
   let out=[];
   try{
-    const htmlOf=(label, text, show, kind, cont)=>pageHtml(label, text, show, kind, cont);
+    const htmlOf=(label, text, show, kind, cont, flush)=>pageHtml(label, text, show, kind, cont, flush);
     const linesOf=(text, kind, cont)=>{
       if(!text) return 0;
-      probe.innerHTML=htmlOf('', text, false, kind, cont);
+      probe.innerHTML=htmlOf('', text, false, kind, cont, false);
       const p=probe.querySelector('p');
       if(!p || !p.firstChild) return 0;
       const range=document.createRange();
@@ -1080,18 +1102,19 @@ function paginate(book){
       const n=[...range.getClientRects()].filter(r=>r.width>0 && r.height>0).length;
       return n || 1;
     };
-    const maxFit=(prefix, words, label, show, kind, cont)=>{
+    const maxFit=(prefix, words, label, show, kind, cont, flush)=>{
       let lo=1, hi=words.length, best=0;
       while(lo<=hi){
         const mid=(lo+hi)>>1;
-        if(fits(prefix+htmlOf(label, words.slice(0, mid).join(' '), show, kind, cont))){ best=mid; lo=mid+1; }
+        if(fits(prefix+htmlOf(label, words.slice(0, mid).join(' '), show, kind, cont, flush))){ best=mid; lo=mid+1; }
         else hi=mid-1;
       }
       return best;
     };
     const widowOrphan=(words, best, kind, cont)=>{
-      return Math.min(best, words.length);
-      let k=best;
+      /* orphan/widow control: keep at least 2 lines of a split paragraph on each page (a few lines of the budget, never the page fill) */
+      if(best>=words.length) return words.length;
+      let k=Math.min(best, words.length);
       while(k>0){
         const kept=linesOf(words.slice(0, k).join(' '), kind, cont);
         const rest=linesOf(words.slice(k).join(' '), kind, true);
@@ -1101,7 +1124,7 @@ function paginate(book){
       }
       return 0;
     };
-    const unitsHtml=group=>group.map(u=>htmlOf(u.label, u.text, !!u.showLabel, u.kind, !!u.cont)).join('');
+    const unitsHtml=group=>group.map(u=>htmlOf(u.label, u.text, !!u.showLabel, u.kind, !!u.cont, !!u.flush)).join('');
     let cur=[];
     const push=group=>{
       if(!group.length) return;
@@ -1122,15 +1145,15 @@ function paginate(book){
       while(off<words.length && guard++<words.length+4){
         const slice=words.slice(off);
         const prefix=unitsHtml(cur);
-        if(fits(prefix+htmlOf(block.label, slice.join(' '), show, block.kind, cont))){
-          cur.push({text:slice.join(' '), startWord:block.startWord+off, endWord:block.startWord+off+slice.length-1, label:block.label, chapterIndex:block.chapterIndex, showLabel:show, kind:block.kind||'', cont:cont});
+        if(fits(prefix+htmlOf(block.label, slice.join(' '), show, block.kind, cont, block.flush))){
+          cur.push({text:slice.join(' '), startWord:block.startWord+off, endWord:block.startWord+off+slice.length-1, label:block.label, chapterIndex:block.chapterIndex, showLabel:show, kind:block.kind||'', cont:cont, flush:!!block.flush});
           break;
         }
-        let best=maxFit(prefix, slice, block.label, show, block.kind, cont);
+        let best=maxFit(prefix, slice, block.label, show, block.kind, cont, block.flush);
         if(best<slice.length) best=widowOrphan(slice, best, block.kind, cont);
         if(best<=0){
           if(cur.length){ push(cur); cur=[]; continue; }
-          best=Math.max(1, maxFit('', slice, block.label, show, block.kind, cont));
+          best=Math.max(1, maxFit('', slice, block.label, show, block.kind, cont, block.flush));
           if(best<slice.length){
             const adj=widowOrphan(slice, best, block.kind, cont);
             if(adj>0) best=adj;
@@ -1138,7 +1161,7 @@ function paginate(book){
         }
         if(best>slice.length) best=slice.length;
         if(best<1) best=1;
-        cur.push({text:slice.slice(0, best).join(' '), startWord:block.startWord+off, endWord:block.startWord+off+best-1, label:block.label, chapterIndex:block.chapterIndex, showLabel:show, kind:block.kind||'', cont:cont});
+        cur.push({text:slice.slice(0, best).join(' '), startWord:block.startWord+off, endWord:block.startWord+off+best-1, label:block.label, chapterIndex:block.chapterIndex, showLabel:show, kind:block.kind||'', cont:cont, flush:!!block.flush});
         off+=best;
         cont=true;
         show=false;
@@ -1184,7 +1207,7 @@ function htmlForRange(start, end){
     const para=listen.paras[w.pi]||{};
     const show=!shown && chapterStart;
     if(show) shown=true;
-    html+=pageHtml(chapterTitle(w.chapterIndex), text.join(' '), show, para.kind||'', cont);
+    html+=pageHtml(chapterTitle(w.chapterIndex), text.join(' '), show, para.kind||'', cont, !!para.flush);
     i=j+1;
   }
   return html;
@@ -1275,7 +1298,8 @@ function renderPages(opts){
   wrapPageWords(body, pg);
   paintMarks();
   if(!(opts&&opts.keepWord) && pg && typeof pg.startWord==='number') listen.index=clampWord(pg.startWord);
-  if($('page-left')) $('page-left').textContent=pg?(pg.label||''):'';
+  /* the bottom bar already names the chapter, so the footer keeps only the page counter */
+  if($('page-left')) $('page-left').textContent='';
   if($('page-right')) $('page-right').textContent=(pageIndex+1)+' / '+pages.length;
   syncChapterButton(pg?pg.chapterIndex:0);
   saveListenProgress();
