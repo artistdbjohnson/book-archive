@@ -44,10 +44,6 @@ const BOOK = {
     dark: '/covers/the-way-front-dark.jpg',
     backLight: '/covers/the-way-back-light.jpg',
     backDark: '/covers/the-way-back-dark.jpg',
-    fullLight: '/covers/the-way-front-light-1600x2560.jpg',
-    fullDark: '/covers/the-way-front-dark-1600x2560.jpg',
-    printLight: '/covers/the-way-front-light-print-6x9-bleed-1876x2776.jpg',
-    printDark: '/covers/the-way-front-dark-print-6x9-bleed-1876x2776.jpg',
     alt: 'The Way, by Douglxss Burley Johnson: a small stamped Chi-Rho on linen, with the title in lowercase below',
     backAlt: 'Back cover of The Way: the book description, an about-the-author note, and DGLXSS Publishing LLC'
   }
