@@ -848,6 +848,8 @@ function pushListenBlock(words, paras, chapterIndex, text, kind, flush){
 }
 function spClass(base, kind){
   if(kind==='head') return base+' ch-head';
+  if(kind==='li') return base+' ls-item';
+  if(kind==='ref') return base+' ls-ref';
   if(kind==='brk') return base+' sc-brk';
   if(kind==='slug'||kind==='action'||kind==='cue'||kind==='dialogue'||kind==='paren'||kind==='trans') return base+' sp-'+kind;
   return base;
@@ -856,6 +858,7 @@ const SCENE_BREAK_RE=/^(?:(?:\*\s*){3,}|-{3,}|_{3,}|#|\u2042|~)$/;
 function buildListen(book){
   const words=[], paras=[];
   const screen=!!(book && book.role==='screenplay');
+  const article=!!(book && book.role==='after-story');
   chapterEntries(book).forEach(entry=>{
     if(!entry.allowed) return;
     const raw=String(entry.ch.text||'').trim();
@@ -872,6 +875,8 @@ function buildListen(book){
       let kind='';
       if(bi===0 && label && headNorm(block)===label) kind='head';
       else if(SCENE_BREAK_RE.test(block)) kind='brk';
+      else if(article && label==='works cited') kind='ref';
+      else if(article && /^\d+\.\s/.test(block)) kind='li';
       /* trade-book rule: first paragraph after a heading or scene break (or a chapter with no heading line) is flush left */
       const flush=!kind && (bi===0 || prev==='head' || prev==='brk');
       pushListenBlock(words, paras, entry.i, block, kind, flush);
@@ -1138,7 +1143,8 @@ function paginate(book){
       });
     };
     blocks.forEach(block=>{
-      if(cur.length && cur[0].chapterIndex!==block.chapterIndex){ push(cur); cur=[]; }
+      /* a companion study is one article: its sections flow on without a page break */
+      if(cur.length && cur[0].chapterIndex!==block.chapterIndex && book.role!=='after-story'){ push(cur); cur=[]; }
       const words=block.text.split(/\s+/).filter(Boolean);
       if(!words.length) return;
       let off=0, cont=false, show=!!block.showLabel, guard=0;
@@ -1205,7 +1211,7 @@ function htmlForRange(start, end){
     const cont=!!(prev && prev.pi===w.pi);
     const chapterStart=!prev || prev.chapterIndex!==w.chapterIndex;
     const para=listen.paras[w.pi]||{};
-    const show=!shown && chapterStart;
+    const show=chapterStart;
     if(show) shown=true;
     html+=pageHtml(chapterTitle(w.chapterIndex), text.join(' '), show, para.kind||'', cont, !!para.flush);
     i=j+1;
@@ -1425,7 +1431,7 @@ function setListenTitle(b){
   setEpubLink(b);
   const root=$('reader');
   if(root){
-    if(b && b.role==='screenplay') root.dataset.role='screenplay';
+    if(b && (b.role==='screenplay' || b.role==='after-story')) root.dataset.role=b.role;
     else root.removeAttribute('data-role');
     if(b && b.series==='A Thin Veiled Night') root.dataset.series='tvn';
     else root.removeAttribute('data-series');
@@ -2418,28 +2424,78 @@ function zipStore(files){
 }
 function xesc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 function xhtml(title, body){ return '<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" xml:lang="en" lang="en"><head><meta charset="utf-8"/><title>'+xesc(title)+'</title><link rel="stylesheet" type="text/css" href="style.css"/></head><body>'+body+'</body></html>'; }
+const BYLINE='Douglxss Burley Johnson / d.b.j.';
+/* Trade typography for generated EPUBs. Same rules as /workspace/ba-theme/chapter-typography-spec.md and The Way EPUB. */
+const EPUB_CSS='@charset "utf-8";\n'
++'body{margin:0 5%;padding-top:.01em;line-height:1.45;text-align:justify;hyphens:auto;-webkit-hyphens:auto;adobe-hyphenate:auto}\n'
++'h1{font-weight:normal;font-size:1.25em;text-align:center;text-indent:0;margin:8em 0 1.6em;margin-top:30%;page-break-before:always;break-before:page;page-break-after:avoid;break-after:avoid;hyphens:none;-webkit-hyphens:none;adobe-hyphenate:none}\n'
++'h2{font-weight:normal;font-size:1.1em;text-align:center;text-indent:0;margin:2em 0 1em;page-break-after:avoid;break-after:avoid;hyphens:none;-webkit-hyphens:none;adobe-hyphenate:none}\n'
++'p{margin:0;text-indent:1.3em;text-align:justify;hyphens:auto;-webkit-hyphens:auto;adobe-hyphenate:auto;orphans:2;widows:2}\n'
++'p.first{text-indent:0}\n'
++'p.brk{text-indent:0;text-align:center;margin:1.1em 0;hyphens:none;-webkit-hyphens:none;adobe-hyphenate:none}\n'
++'p.li{text-indent:0;text-align:left;margin:.5em 0}\n'
++'p.ref{text-indent:-1.3em;margin:.5em 0 .5em 1.3em;text-align:left;hyphens:none;-webkit-hyphens:none;adobe-hyphenate:none}\n'
++'p.sp{text-indent:0;text-align:left;margin:0 0 .8em;font-family:monospace;hyphens:none;-webkit-hyphens:none;adobe-hyphenate:none}\n'
++'p.slug{font-weight:bold;margin-top:1.2em}\np.cue{margin:1em 0 0 35%;margin-bottom:0}\np.dlg{margin:0 15% .8em 15%}\np.par{margin:0 0 0 25%;font-style:italic}\np.trans{text-align:right}\n'
++'div.title{text-align:center;margin-top:28%}div.title p,div.title h1{text-indent:0;text-align:center;margin:0;page-break-before:auto;break-before:auto}\n'
++'div.title p.book{font-size:1.4em;letter-spacing:.12em;margin-bottom:1.2em}div.title p.by{margin:.4em 0}div.title p.author{margin-bottom:2em}\n'
++'nav#toc ol{line-height:1.7}\n';
+function epubBlocks(b, label, text){
+  const norm=t=>String(t||'').replace(/^#+\s*/,'').replace(/\s+/g,' ').trim().toLowerCase();
+  const raw=String(text||'').trim();
+  if(b.role==='screenplay'){
+    const map={slug:'slug',action:'',cue:'cue',dialogue:'dlg',paren:'par',trans:'trans'};
+    return screenplayUnits(raw).map(u=>'<p class="sp'+(map[u.kind]?' '+map[u.kind]:'')+'">'+xesc(u.text)+'</p>');
+  }
+  const blocks=raw.split(/\n\n+/).map(x=>x.trim()).filter(Boolean);
+  if(blocks.length && norm(blocks[0])===norm(label)) blocks.shift();   /* the heading is set once, from the label */
+  const ref=b.role==='after-story' && norm(label)==='works cited';
+  let prevFlush=true;
+  return blocks.map(p=>{
+    let cls='';
+    if(SCENE_BREAK_RE.test(p)){ prevFlush=true; return '<p class="brk">* * *</p>'; }
+    if(ref) cls='ref';
+    else if(b.role==='after-story' && /^\d+\.\s/.test(p)) cls='li';
+    else if(prevFlush) cls='first';
+    prevFlush=false;
+    return '<p'+(cls?' class="'+cls+'"':'')+'>'+xesc(p).replace(/\n/g,'<br/>')+'</p>';
+  });
+}
 function buildEpub(b){
   if(!epubAllowed(b)) return null;
   const title=b.title||b.id, author='Douglxss Burley Johnson', uid='urn:dbj:archive:'+b.id;
-  const screen=b.role==='screenplay';
-  const chs=chapterEntries(b).filter(e=>e.allowed && String(e.ch.text||'').trim()).map((e,n)=>{
-    const label=e.ch.label||chapterLabel(e.i);
-    const paras=String(e.ch.text).trim().split(/\n\n+/).filter(Boolean);
-    const body='<section epub:type="chapter"><h2>'+xesc(label)+'</h2>'+paras.map((p,k)=>'<p'+(k===0?' class="first"':'')+'>'+xesc(p).replace(/\n/g,'<br/>')+'</p>').join('')+'</section>';
-    return {id:'c'+(n+1), file:'c'+(n+1)+'.xhtml', label:label, html:xhtml(label, body)};
-  });
-  if(!chs.length) return null;
+  const screen=b.role==='screenplay', article=b.role==='after-story';
+  const ents=chapterEntries(b).filter(e=>e.allowed && String(e.ch.text||'').trim());
+  if(!ents.length) return null;
+  let chs;
+  if(article){
+    /* a companion study is one article: sections flow, no page break between them */
+    const body='<section epub:type="chapter" id="s0">'+ents.map((e,n)=>{
+      const label=e.ch.label||chapterLabel(e.i);
+      return '<h2 id="s'+(n+1)+'">'+xesc(label)+'</h2>'+epubBlocks(b,label,e.ch.text).join('');
+    }).join('')+'</section>';
+    chs=[{id:'c1', file:'c1.xhtml', label:title, html:xhtml(title, body), anchors:ents.map((e,n)=>({href:'c1.xhtml#s'+(n+1), label:e.ch.label||chapterLabel(e.i)}))}];
+  } else {
+    chs=ents.map((e,n)=>{
+      const label=e.ch.label||chapterLabel(e.i);
+      const body='<section epub:type="chapter" id="ch'+(n+1)+'"><h1>'+xesc(label)+'</h1>'+epubBlocks(b,label,e.ch.text).join('')+'</section>';
+      return {id:'c'+(n+1), file:'c'+(n+1)+'.xhtml', label:label, html:xhtml(label, body)};
+    });
+  }
+  const navItems=article?chs[0].anchors:chs.map(c=>({href:c.file, label:c.label}));
   const mod=new Date().toISOString().replace(/\.\d+Z$/,'Z');
-  const css='body{margin:0 4%;font-family:serif;line-height:1.5}h1,h2{font-weight:normal;text-align:center;margin:2em 0 1.5em}h2{font-size:1.1em;letter-spacing:.12em;text-transform:uppercase}p{margin:0;text-indent:1.4em;text-align:justify}p.first{text-indent:0}'+(screen?'p{text-indent:0;text-align:left;margin:0 0 .8em;font-family:monospace}':'')+'.cover{text-align:center;margin-top:30%}.cover h1{font-size:1.6em}.cover p{text-indent:0;text-align:center}';
-  const mark='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900"><rect width="600" height="900" fill="#fff"/><g stroke="#000" stroke-width="34" stroke-linecap="square"><path d="M190 250l220 220M410 250L190 470"/><path d="M170 540h260M170 590h260M170 640h260M170 690h260" stroke-width="14"/></g><text x="300" y="800" text-anchor="middle" font-family="serif" font-size="30" fill="#000">'+xesc(title)+'</text></svg>';
+  const css=EPUB_CSS;
+  const mark='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900"><rect width="600" height="900" fill="#fff"/><g stroke="#000" stroke-width="34" stroke-linecap="square"><path d="M190 250l220 220M410 250L190 470"/><path d="M170 540h260M170 590h260M170 640h260M170 690h260" stroke-width="14"/></g><text x="300" y="800" text-anchor="middle" font-family="serif" font-size="'+Math.max(14,Math.min(30,Math.floor(540/(String(title).length*.52))))+'" fill="#000">'+xesc(title)+'</text></svg>';
+  const nav='<nav epub:type="toc" id="toc"><h2>Contents</h2><ol>'+navItems.map(c=>'<li><a href="'+c.href+'">'+xesc(c.label)+'</a></li>').join('')+'</ol></nav>'
+    +'<nav epub:type="landmarks" hidden="hidden"><ol><li><a epub:type="bodymatter" href="'+navItems[0].href+'">Start reading</a></li></ol></nav>';
   const files=[
     {name:'mimetype', data:'application/epub+zip'},
     {name:'META-INF/container.xml', data:'<?xml version="1.0" encoding="utf-8"?>\n<container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>'},
     {name:'OEBPS/content.opf', data:'<?xml version="1.0" encoding="utf-8"?>\n<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="en"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="uid">'+xesc(uid)+'</dc:identifier><dc:title>'+xesc(title)+'</dc:title><dc:creator>'+author+'</dc:creator><dc:language>en</dc:language><meta property="dcterms:modified">'+mod+'</meta><meta name="cover" content="cover-img"/></metadata><manifest><item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/><item id="css" href="style.css" media-type="text/css"/><item id="cover-img" href="cover.svg" media-type="image/svg+xml" properties="cover-image"/><item id="title" href="title.xhtml" media-type="application/xhtml+xml"/>'+chs.map(c=>'<item id="'+c.id+'" href="'+c.file+'" media-type="application/xhtml+xml"/>').join('')+'</manifest><spine><itemref idref="title"/>'+chs.map(c=>'<itemref idref="'+c.id+'"/>').join('')+'</spine></package>'},
-    {name:'OEBPS/nav.xhtml', data:xhtml('Contents','<nav epub:type="toc" id="toc"><h1>Contents</h1><ol>'+chs.map(c=>'<li><a href="'+c.file+'">'+xesc(c.label)+'</a></li>').join('')+'</ol></nav>')},
+    {name:'OEBPS/nav.xhtml', data:xhtml('Contents', nav)},
     {name:'OEBPS/style.css', data:css},
     {name:'OEBPS/cover.svg', data:mark},
-    {name:'OEBPS/title.xhtml', data:xhtml(title,'<div class="cover"><h1>'+xesc(title)+'</h1><p>'+author+'</p></div>')}
+    {name:'OEBPS/title.xhtml', data:xhtml(title,'<div class="title"><p class="book">'+xesc(title.toUpperCase())+'</p><p class="by">by</p><p class="author">'+BYLINE+'</p></div>')}
   ].concat(chs.map(c=>({name:'OEBPS/'+c.file, data:c.html})));
   return zipStore(files);
 }
