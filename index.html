@@ -339,6 +339,15 @@ body.reader-open{overflow:hidden}
 .reader-root:not([data-role="screenplay"]) .scroll-inner>:first-child.ch-head,.reader-root:not([data-role="screenplay"]) .scroll-inner>.chapter-label:first-child{margin-top:calc(var(--drop) * .6)}
 .reader-root:not([data-role="screenplay"]) .page-body p.sc-brk,.reader-root:not([data-role="screenplay"]) .scroll-p.sc-brk,.reader-root:not([data-role="screenplay"]) .listen-p.sc-brk{text-align:center;text-align-last:center;text-indent:0;letter-spacing:.3em;margin:1.1em 0;color:var(--r-muted)}
 .reader-root:not([data-role="screenplay"]) .page-body p.sc-brk+p,.reader-root:not([data-role="screenplay"]) .scroll-p.sc-brk+p,.reader-root:not([data-role="screenplay"]) .page-body p.ch-head+p,.reader-root:not([data-role="screenplay"]) .scroll-p.ch-head+p{text-indent:0}
+/* companion study (role after-story): one article. Section heads are small, questions are flush, Works Cited hangs. */
+.reader-root[data-role="after-story"]{--drop:2.2em}
+.reader-root[data-role="after-story"] .page-body p.ch-head,.reader-root[data-role="after-story"] .scroll-p.ch-head,.reader-root[data-role="after-story"] .page-body .pg-label,.reader-root[data-role="after-story"] .scroll-inner .chapter-label{font-size:1.12em;margin:1.9em 0 1em;letter-spacing:.03em}
+.reader-root[data-role="after-story"] .page-body>:first-child.ch-head,.reader-root[data-role="after-story"] .page-body>.pg-label:first-child,.reader-root[data-role="after-story"] .scroll-inner>:first-child.ch-head,.reader-root[data-role="after-story"] .scroll-inner>.chapter-label:first-child{margin-top:.5em}
+.reader-root[data-role="after-story"] .page-body p.ch-head::after,.reader-root[data-role="after-story"] .scroll-p.ch-head::after,.reader-root[data-role="after-story"] .page-body .pg-label::after,.reader-root[data-role="after-story"] .scroll-inner .chapter-label::after{display:none}
+.reader-root:not([data-role="screenplay"]) .page-body p.ls-item,.reader-root:not([data-role="screenplay"]) .scroll-p.ls-item{text-indent:0;text-align:left;margin:.55em 0}
+.reader-root:not([data-role="screenplay"]) .page-body p.ls-ref,.reader-root:not([data-role="screenplay"]) .scroll-p.ls-ref{text-indent:-1.4em;padding-left:1.4em;text-align:left;margin:.55em 0;-webkit-hyphens:manual;hyphens:manual}
+.reader-root:not([data-role="screenplay"]) .page-body p.ls-ref.pg-cont{text-indent:0}
+.reader-root:not([data-role="screenplay"]) .page-body p.ls-ref:last-child,.reader-root:not([data-role="screenplay"]) .page-body p.ls-item:last-child{margin-bottom:0}
 .book-grid > .grid-section{grid-column:1/-1;margin:4px 0 2px;padding:16px 16px;border:1px solid var(--line);border-radius:10px;background:var(--tile-2);align-items:center;min-height:64px}
 .book-grid > .grid-section:not(.is-collapsed){background:var(--tile)}
 .book-grid > .grid-section .m{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
