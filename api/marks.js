@@ -3,7 +3,7 @@ import { timingSafeEqual } from 'crypto';
 import { isMember } from './_lib.js';
 
 const PATH = 'marks/marks.json';
-const OPEN_IDS = new Set(['qf-first-water','qf-perimeter-sample','tvn-the-helmet-at-bake-oven-knob','tvn-the-hills-above-allentown','tvn-the-hills-above-allentown-screenplay','tvn-the-hills-above-allentown-study']);
+const OPEN_IDS = new Set(['qf-first-water','qf-perimeter-sample','qf-living-water','tvn-the-helmet-at-bake-oven-knob','tvn-the-hills-above-allentown','tvn-the-hills-above-allentown-screenplay','tvn-the-hills-above-allentown-study']);
 const hits = new Map();
 function rateOk(req) {
   const ip = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim() || 'x';
