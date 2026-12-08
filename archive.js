@@ -845,6 +845,46 @@ function screenplayUnits(text){
   });
   return units;
 }
+/* Reader italics: source markdown *like this* is shown in italics with the markers hidden (display:none keeps
+   textContent, word indices and marks identical). Scene breaks (* * *) are separate blocks and are skipped. */
+const ITAL_RE=/\*([^*\s](?:[^*]*[^*\s])?)\*/g;
+function italScan(text){
+  const t=String(text||'');
+  const em=new Array(t.length).fill(false), hide=new Array(t.length).fill(false);
+  let m; ITAL_RE.lastIndex=0;
+  while((m=ITAL_RE.exec(t))){
+    hide[m.index]=true; hide[m.index+m[0].length-1]=true;
+    for(let k=m.index+1;k<m.index+1+m[1].length;k++) em[k]=true;
+  }
+  return {em:em, hide:hide};
+}
+function italHtmlAt(t, scan, from, to){
+  const out=[]; let cur=null;
+  for(let k=from;k<to;k++){
+    const e=scan.em[k], h=scan.hide[k];
+    if(cur===null || cur.em!==e || cur.hide!==h){ cur={text:t[k], em:e, hide:h}; out.push(cur); }
+    else cur.text+=t[k];
+  }
+  return out.map(pc=>pc.hide?'<span class="ital-mark">'+escapeHtml(pc.text)+'</span>':(pc.em?'<em>'+escapeHtml(pc.text)+'</em>':escapeHtml(pc.text))).join('');
+}
+function italParaHtml(text, skip){
+  const t=String(text||'');
+  if(skip || t.indexOf('*')<0) return escapeHtml(t);
+  return italHtmlAt(t, italScan(t), 0, t.length);
+}
+/* words: array of {text,i}; tokens are joined by single spaces, as the callers join them */
+function wordsHtml(words){
+  const texts=words.map(w=>String(w.text));
+  const joined=texts.join(' ');
+  const scan=joined.indexOf('*')>=0?italScan(joined):null;
+  let pos=0;
+  return words.map((w,n)=>{
+    const t=texts[n];
+    const inner=scan?italHtmlAt(joined, scan, pos, pos+t.length):escapeHtml(t);
+    pos+=t.length+1;
+    return '<span class="w" data-i="'+w.i+'">'+inner+'</span>';
+  }).join(' ');
+}
 function pushListenBlock(words, paras, chapterIndex, text, kind, flush){
   const tokens=String(text||'').match(/\S+/g)||[];
   if(!tokens.length) return;
@@ -989,7 +1029,7 @@ function renderScroll(){
         head='<div class="chapter-label" id="ch-'+p.chapterIndex+'" data-ch="'+p.chapterIndex+'">'+escapeHtml(label)+'</div>';
       }
     }
-    const words=(byPara[p.pi]||[]).map(w=>'<span class="w" data-i="'+w.i+'">'+escapeHtml(w.text)+'</span>').join(' ');
+    const words=wordsHtml(byPara[p.pi]||[]);
     const cls=spClass('scroll-p', p.kind)+(p.flush||head?' sc-first':'');
     return head+'<p class="'+cls+'"'+anchor+'>'+words+'</p>';
   }).join('');
@@ -1030,7 +1070,7 @@ function chapterTitle(index){
 function pageHtml(label, text, showLabel, kind, cont, flush){
   const cls=[spClass('', kind).trim(), cont?'pg-cont':'', (flush&&!cont)?'pg-first':''].filter(Boolean).join(' ');
   const attr=cls?(' class="'+cls+'"'):'';
-  const body=String(text||'').split(/\n\n+/).filter(Boolean).map(p=>'<p'+attr+'>'+escapeHtml(p)+'</p>').join('');
+  const body=String(text||'').split(/\n\n+/).filter(Boolean).map(p=>'<p'+attr+'>'+italParaHtml(p, kind==='brk')+'</p>').join('');
   if(kind==='head') showLabel=false;
   return (showLabel?'<div class="pg-label"><span>'+escapeHtml(label)+'</span></div>':'')+(body||'<p>\u2014</p>');
 }
@@ -1459,7 +1499,7 @@ function renderTrack(){
     (byPara[w.pi]=byPara[w.pi]||[]).push(w);
   });
   track.innerHTML=listen.paras.map(p=>{
-    const inner=(byPara[p.pi]||[]).map(w=>'<span class="w" data-i="'+w.i+'">'+escapeHtml(w.text)+'</span>').join(' ');
+    const inner=wordsHtml(byPara[p.pi]||[]);
     return '<p class="'+spClass('listen-p', p.kind)+'" data-pi="'+p.pi+'">'+inner+'</p>';
   }).join('');
   listen.lineTops=null;
@@ -2256,7 +2296,7 @@ function wrapPageWords(body, pg){
     const toks=String(p.textContent||'').match(/\S+/g)||[];
     if(!toks.length || i>pg.endWord+1) return;
     if(!listen.words[i] || listen.words[i].text!==toks[0]) return;
-    p.innerHTML=toks.map(t=>'<span class="w" data-i="'+(i++)+'">'+escapeHtml(t)+'</span>').join(' ');
+    p.innerHTML=wordsHtml(toks.map(t=>({text:t, i:i++})));
   });
 }
 function paintMarks(){
