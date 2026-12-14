@@ -12,7 +12,7 @@ import json, re, subprocess, sys, zipfile, io, html, os, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BYLINE = 'Douglxss Burley Johnson / d.b.j.'
-WORKS = {'qf-first-water': 'epub/first-water.epub', 'qf-perimeter-sample': 'epub/perimeter-sample.epub'}
+WORKS = {'qf-first-water': 'epub/first-water.epub', 'qf-perimeter-sample': 'epub/perimeter-sample.epub', 'qf-living-water': 'epub/living-water.epub'}
 
 JS = r"""
 const fs=require('fs');const src=fs.readFileSync(process.argv[1],'utf8');
