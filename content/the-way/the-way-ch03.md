@@ -54,7 +54,7 @@ The mother with the baby got it. She tore a piece for herself and a smaller piec
 
 She didn't say anything. She held it there, about a hand's width from my fingers, and waited.
 
-I knew what it meant if I took it. It meant I was one of them, here in this room where somebody could count me, and the next time a crowd came up the market street I wouldn't be standing at my counter watching it go by. I knew that, and I also knew she wasn't asking me any of that. She was just holding out bread.
+I knew what it meant if I took it. It meant I was one of them, here in this room where someone could count me, and the next time a crowd came up the market street I wouldn't be standing at my counter watching it go by. I knew that, and I also knew she wasn't asking me any of that. She was just holding out bread.
 
 I didn't reach for it. My hands were down at my sides against the wall, and they stayed there. I don't know how long she held it. Long enough that her arm had to be getting tired, with the baby on her other shoulder. She didn't look at me like I had done something wrong. She looked at me like a woman looks at a man who is standing in the rain, when she knows she can't make him come inside.
 
@@ -90,4 +90,4 @@ My room was hot and dark. The fig was still on the sill, and the ants had gone o
 
 When I put my sleeve up to my face, I could smell that low room in the cloth, the bread and the lamp oil and all those people packed in close together. I stood there at the window smelling it until the last lamp in the houses across the yard had gone out.
 
-I thought about the boy on the step, too. He couldn't have been more than sixteen, and they had put him out there alone in the dark to watch the lane for the council's men. If they came, he was the one who would see them first, and he was the one they would grab. He had let me in anyway. A toll man who wrote everything down, and he had looked at my pouch and then at my face and pulled the door open. I didn't sleep much that night.
+I thought about the boy on the step, too. He couldn't have been more than sixteen, and they had put him out there alone in the night to watch the lane for the council's men. If they came, he was the one who would see them first, and he was the one they would grab. He had let me in anyway. A toll man who wrote everything down, and he had looked at my pouch and then at my face and pulled the door open. I didn't sleep much that night.

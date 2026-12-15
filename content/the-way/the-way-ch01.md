@@ -36,7 +36,7 @@ I understood it because I had been thinking it already. The contract belonged to
 
 My hand came back down to my side. I let the arm hold me, and I let the crowd hold me.
 
-Stephen lifted his face up toward the sky over the wall. The blood from his temple was running into his eye, and he blinked it out and kept looking up. He was looking at something, and his face had opened up the way it used to on his father's roof when he was about to tell me something I wasn't going to believe.
+Stephen raised his face up toward the sky over the wall. The blood from his temple was running into his eye, and he blinked it out and kept looking up. He was looking at something, and his face had opened up the way it used to on his father's roof when he was about to tell me something I wasn't going to believe.
 
 "I see the heavens opened and the Son of Man standing at the right hand of God."
 
@@ -56,7 +56,7 @@ Someone rolled the wall stone off of Stephen. He turned onto his side, and a roc
 
 "Eleazar," he said.
 
-I don't know if anybody else heard it. Then he lifted his face up again.
+I don't know if anyone else heard it. Then he raised his face up again.
 
 "Lord Jesus, receive my spirit."
 
@@ -92,11 +92,11 @@ My room was up an outside stair over the drying racks. There was a cot in it, a 
 
 I didn't light the lamp, even though it was full of oil and the flint was sitting right next to it. I watched the window go from gray to dark.
 
-I tried to work out how it had gotten that far. I knew some of it that night, and the rest came to me over the next days, from the market and from men talking at my own counter. Some men from one of the synagogues, the one where the freed slaves and their sons prayed, had been arguing with him for weeks and losing. So they found men who would say they had heard him speak against the Temple and against the Law of Moses, and they took him in front of the council, which was the high priest and the elders who judged that kind of thing. To most of the city, talking against the Temple was close to cursing God, and the Law said a man who cursed God was to be taken outside and stoned. I had heard Stephen say a lot of things over the years. I never once heard him curse God.
+I tried to work out how it had gotten that far. I knew some of it that night, and the rest came to me over the next days, from the market and from men talking at my own counter. Some men from one of the synagogues, the one where the freed slaves and their sons prayed, had been arguing with him for weeks and losing. So they found men who would say they had heard him speak against the Temple and against the Law of Moses, and they took him in front of the council, which was the high priest and the elders who judged things like that. To most of the city, talking against the Temple was close to cursing God, and the Law said a man who cursed God was to be taken outside and stoned. I had heard Stephen say a lot of things over the years. I never once heard him curse God.
 
 When we were boys, Stephen and I used to climb up the ladder onto his father's roof in the evenings and argue until my mother came out into the lane and called up, "Eleazar," and then I had to climb down. He would say the light coming up over the Mount of Olives in the morning was enough for a man to live on, if he would only look at it. I would tell him the man who owned the house didn't take light for rent. He laughed every time, and we would split a loaf and start the whole argument over the next night.
 
-We grew up and went different ways after that. I took the contract, and he took up with the Galilean's people, and each of us thought the other had picked the wrong side of the argument. He still stopped at my counter, though, and he still talked to me the way he had on the roof. About ten days before, I had told him to keep his voice down in the synagogues. He said a man who kept his voice down about the light was only renting it. I had been sore at him for that, and I hadn't gotten over it yet. That was what I was holding onto in the dark, that I had still been a little sore at him.
+We grew up and went different ways after that. I took the contract, and he took up with the Galilean's people, and each of us thought the other had picked the wrong side of the argument. He still stopped at my counter, though, and he still talked to me the way he had on the roof. About ten days before, I had told him to keep his voice down in the synagogues. He said a man who kept his voice down about the light was only renting it. I had been sore at him for that, and I hadn't gotten over it yet. That was what I was holding onto in the night, that I had still been a little sore at him.
 
 My father used to say the evening prayer facing the wall, with his hands open in front of him. I knew every word of it. I sat on the cot with my hands between my knees and didn't say any of them.
 

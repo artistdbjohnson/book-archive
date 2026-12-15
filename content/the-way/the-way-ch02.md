@@ -4,9 +4,9 @@ The iron box was chained to the front leg of my counter, and the chain was still
 
 The gate opened at first light the same as any other morning. The guards pulled the big doors back and propped them, and the first loads that had been waiting outside on the road all night started coming through under the arch. There was a man with a string of camels carrying salt, and behind him a farmer with two baskets of cucumbers hanging off a pole, and behind him a woman with a donkey that wouldn't walk over the cracked paving stone until she slapped it on the rump. Each wheel and hoof that went over that stone made its little knock, and I counted them.
 
-I had slept some. I had gotten up in the dark and come to the gate the long way around, so I wouldn't walk past the council hall, and the fig was still sitting on the windowsill back in my room where I had left it.
+I had slept some. I had gotten up before light and come to the gate the long way around, so I wouldn't walk past the council hall, and the fig was still sitting on the windowsill back in my room where I had left it.
 
-I had thought about not coming at all. Lying there before light, I went through it like a count. If I didn't open the box, the clerk would hear about it by noon, and the farming rights would want to know why their gate was shut on a working day. They would put someone else on my stool by the end of the week. And then I would be a man with no work who had been seen in the crowd when Stephen died, and everybody would wonder what I was hiding. Going to the gate was the safer thing. I told myself it was also the ordinary thing, and that a man who has just watched his friend killed ought to do ordinary things. I don't know if I believed that. I got up and went anyway.
+I had thought about not coming at all. Lying there before light, I went through it like a count. If I didn't open the box, the clerk would hear about it by noon, and the farming rights would want to know why their gate was shut on a working day. They would put someone else on my stool by the end of the week. And then I would be a man with no work who had been seen in the crowd when Stephen died, and everyone would wonder what I was hiding. Going to the gate was the safer thing. I told myself it was also the ordinary thing, and that a man who has just watched his friend killed ought to do ordinary things. I don't know if I believed that. I got up and went anyway.
 
 The older guard came over to my counter a little after the salt man had gone through. He stood there rubbing his knee before he said anything.
 
@@ -16,7 +16,7 @@ The older guard came over to my counter a little after the salt man had gone thr
 
 He nodded once and went back to his post, and he didn't bring it up again.
 
-The tombs were cut into the hills outside the city, and a man who had been stoned for cursing God wasn't supposed to be mourned out loud like that. Everybody knew it. His people had done it anyway, all night and all the way down the road, and they had done it where the watch on the wall could hear them. I thought about that a lot more than I thought about the darker earth. I hadn't gone out there with them. I had been lying on my cot a short walk away with the bar across the door.
+The tombs were cut into the hills outside the city, and a man who had been stoned for cursing God wasn't supposed to be mourned out loud like that. Everyone knew it. His people had done it anyway, all night and all the way down the road, and they had done it where the watch on the wall could hear them. I thought about that a lot more than I thought about the darker earth. I hadn't gone out there with them. I had been lying on my cot a short walk away with the bar across the door.
 
 From my counter I could see a little of the open ground off to the left, past the date seller's mat. It looked the way it always looked, rubble and thistle and broken roof tile, except there was one patch near the middle where the dirt was darker than the dirt around it. I looked at it until a man with a cart of firewood came up to the counter, and then I looked at him.
 
@@ -84,7 +84,7 @@ I looked past him at the road, where a man with a cart of melons was waiting in 
 
 He took his donkey by the rope and led it on through the arch, and the boards rocked a little on its sides, and I watched his back until he went around the corner. Then I waved the melon man up and charged him for his melons.
 
-I thought about what he had asked me all afternoon. Eating together sounds like nothing, but in that city it was about the plainest thing a man could do to say whose side he was on. Nobody broke bread with people he wasn't willing to be counted with. And everybody knew by then who Stephen's people were, and which ones the council was watching. I had said it to him the only way I knew how to say it. I collect the tolls. I sit at the gate, and I take the copper from everybody, and I don't eat with anybody, and that keeps me safe. He had heard all of that, and he had told me he wasn't asking about it.
+I thought about what he had asked me all afternoon. Eating together sounds like nothing, but in that city it was about the plainest thing a man could do to say whose side he was on. Nobody broke bread with people he wasn't willing to be counted with. And everyone knew by then who Stephen's people were, and which ones the council was watching. I had said it to him the only way I knew how to say it. I collect the tolls. I sit at the gate, and I take the copper from everyone, and I don't eat with anyone, and that keeps me safe. He had heard all of that, and he had told me he wasn't asking about it.
 
 On the eighth day a young woman with a basket came.
 
@@ -106,10 +106,10 @@ The way home took me right through the lower market, the same as it did every ni
 
 I didn't turn into the lane. I walked past it at the same pace I had been walking, and I didn't slow down until I was past the oil sellers and the market was behind me.
 
-I kept seeing the man in the crowd who had turned around and looked at me. If he knew my face, then other men did too. If one of them saw me duck through a low door eight days after the stoning, he wouldn't have to say anything to anybody. He would only have to remember it. That was what I was afraid of then, that somebody would remember.
+I kept seeing the man in the crowd who had turned around and looked at me. If he knew my face, then other men did too. If one of them saw me duck through a low door eight days after the stoning, he wouldn't have to say anything to anyone. He would only have to remember it. That was what I was afraid of then, that someone would remember.
 
 Back at the dye works, the dyers had gone home and the yard was empty. I went up the outside stair and opened my door. The fig was still sitting on the windowsill where I had put it the first night, and it had gone dark and soft in the heat, and a couple of ants had found it and were walking around on the skin. The skin was still whole. I left it there.
 
 The basin still had its skin of dust on top. The lamp was still sitting on the shelf, full of oil, with the flint next to it.
 
-I sat down on the cot in the dark and took off my sandals, and I set them side by side on the floor next to the cot where I could find them in the morning.
+I sat down on the cot in the unlit room and took off my sandals, and I set them side by side on the floor next to the cot where I could find them in the morning.

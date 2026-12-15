@@ -66,7 +66,7 @@ They went in through the yard. The dyers were working, and they stopped and stoo
 
 Down on the road that night, none of it had happened yet. The man and the woman under the tree had got up. I heard them before I saw them, his breath going in short on one side and her saying something low to him. Then they went on up the road toward the village, slow. I stood up, and my legs had gone stiff from the cold stone, and I had to stand there a little before I could walk on them. Then I went on after them, back the same distance I'd been all evening.
 
-Outside the village somebody had spread their washing out on the bushes along the road to dry and left it there into the night. There were five or six tunics and a long cloth laid out over the thorns, pale in the dark all the way along the side of the road, and nobody about. I went past them.
+Outside the village someone had spread their washing out on the bushes along the road to dry and left it there into the night. There were five or six tunics and a long cloth laid out over the thorns, pale in the night all the way along the side of the road, and nobody about. I went past them.
 
 The rest of it the man had from the dye works man himself, who came up to the offices after the Sabbath to tell them the room was empty and let again, because they had it on their board.
 
@@ -82,13 +82,13 @@ That was the end of my room. By the end of the next week, the man said, there wa
 
 I didn't know any of that then. On the road that night I only knew what was in front of me.
 
-The two of them went on into the village, and I stopped out at the edge of it where the first walls began, by a wall with an old olive tree leaning over it. A dog came out from between two of the houses and barked at me from a good way off, and when I didn't move it went back in. There were more dogs somewhere farther in, and lamps in a few houses still, and somebody's door shut. The two of them went in between the houses and I lost them.
+The two of them went on into the village, and I stopped out at the edge of it where the first walls began, by a wall with an old olive tree leaning over it. A dog came out from between two of the houses and barked at me from a good way off, and when I didn't move it went back in. There were more dogs somewhere farther in, and lamps in a few houses still, and someone's door shut. The two of them went in between the houses and I lost them.
 
 I stood there. The village smelled of cooking fires that had gone down to coals, and of goats, and of the dust that the day had left on everything.
 
-Out here a stranger was supposed to be taken in. It was in the Law, and every village I'd ever heard of kept it, that if a traveler sat down in the open place of a town at night, somebody would come and bring him home and feed him. But that was a traveler who could say where he was from and who his people were. I was a toll man from Jerusalem who had left his key on the counter, and anybody who took me in would have to remember my face when somebody came asking. I didn't want to be anybody's trouble yet. I didn't know if they had somewhere to go in there, people they knew, or if they'd walk straight through and go on in the dark. I didn't go after them to find out. I'd come as far behind them as I could without being with them.
+Out here a stranger was supposed to be taken in. It was in the Law, and every village I'd ever heard of kept it, that if a traveler sat down in the open place of a town at night, someone would come and bring him home and feed him. But that was a traveler who could say where he was from and who his people were. I was a toll man from Jerusalem who had left his key on the counter, and anyone who took me in would have to remember my face when someone came asking. I didn't want to be anyone's trouble yet. I didn't know if they had somewhere to go in there, people they knew, or if they'd walk straight through and go on in the night. I didn't go after them to find out. I'd come as far behind them as I could without being with them.
 
-The road in front of the village was rutted deep from the carts in the rains, and the ruts had dried hard with sharp edges, and in the dark I kept putting my foot down into one or turning it on the edge of one. Twice I nearly went over.
+The road in front of the village was rutted deep from the carts in the rains, and the ruts had dried hard with sharp edges, and in the night I kept putting my foot down into one or turning it on the edge of one. Twice I nearly went over.
 
 My feet were sore. I'd been on them all day at the counter and then all evening on the road, and the road had stones in it. I sat down with my back against the wall and took my sandals off and rubbed my feet, one and then the other, and then I put the sandals back on and tied them.
 

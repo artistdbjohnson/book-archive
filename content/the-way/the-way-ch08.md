@@ -2,7 +2,7 @@
 
 They opened the lamp shop the same night I took the man's wrist.
 
-I locked up when the light started to go, and I walked home through the lower market. When I got to my own turn, I could hear it from down the street of the potters. It wasn't loud. It was the sound of a lot of men standing in one place and a few of them giving orders, and the neighbors talking low in their doorways, and every so often somebody hitting wood. I didn't go to my turn. I went on down the street of the potters, past the jars with their ropes on them, and I stopped at the top of the potters' steps with some people who were already standing there looking down.
+I locked up when the light started to go, and I walked home through the lower market. When I got to my own turn, I could hear it from down the street of the potters. It wasn't loud. It was the sound of a lot of men standing in one place and a few of them giving orders, and the neighbors talking low in their doorways, and every so often someone hitting wood. I didn't go to my turn. I went on down the street of the potters, past the jars with their ropes on them, and I stopped at the top of the potters' steps with some people who were already standing there looking down.
 
 There were torches at the bottom. There were six or seven men from the Temple guard, and two of them had a heavy bar of wood between them, and they were swinging it into the door of the lamp shop. It took them four tries. An old potter standing next to me, with clay still dried gray on his forearms, said low, to nobody, "That's the third door on this street." Nobody answered him. On the fourth one the door went in and hung off its top hinge, and a puff of clay dust came out into the torchlight.
 
@@ -14,13 +14,13 @@ He came down right past me. I could have reached out and touched his cloak. He d
 
 He wasn't in there long. When he came out, he was still holding his cloak up off the ground. One of the guards came out after him with the cloth that had been hung over the shutter, and another one came out with the two clay lamps, one in each hand, and set them down in the street. They were cold. Nobody had lit them since the night before. The young man from the coats looked at the lamps on the ground, and then he said something short to the man with the ink, and the man with the ink nodded.
 
-There wasn't anybody in there. They had kept their word about not coming back.
+There wasn't anyone in there. They had kept their word about not coming back.
 
 I thought that was the end of it. The guards started to come back up the steps with their torches, and the people around me started to move off. But the young man from the coats didn't come back up. He walked along the bottom of the steps to the third house down, a little house with a blue door, and he stood in front of it and waited while one of the guards knocked. Nobody came. The guard knocked again. Then the young man from the coats put his own hand flat on the door and pushed it, and it wasn't barred, and it swung in. He went in through it himself, and the guards went in after him.
 
 They brought her out a little after that.
 
-I knew her face. She had been in both rooms, the storeroom by the lane and the lamp shop, and I had never said a word to her or heard her say one. In the storeroom she had sat near the front, and when the man on the stool talked about the widows, she had put her face in her hands. She was older than I'd thought. She was barefoot, the way a woman would be in her own house at night when somebody came in, and she had a shawl around her shoulders that somebody must have handed her on the way out. They had tied her wrists in front of her with the same kind of cord they'd used on the woodworker.
+I knew her face. She had been in both rooms, the storeroom by the lane and the lamp shop, and I had never said a word to her or heard her say one. In the storeroom she had sat near the front, and when the man on the stool talked about the widows, she had put her face in her hands. She was older than I'd thought. She was barefoot, the way a woman would be in her own house at night when someone came in, and she had a shawl around her shoulders that someone must have handed her on the way out. They had tied her wrists in front of her with the same cord they'd used on the woodworker.
 
 I think she was one of the widows. I can't prove it, and I never learned her name. But she had put her face in her hands when the old man said there were women in that room who had eaten because of Stephen, and she lived alone in a little house with a girl who could have been a granddaughter, and nobody came out of that house to stand up for her but the girl. If I'm right, Stephen had carried bread down those same steps to her door, maybe a hundred times.
 
@@ -40,9 +40,9 @@ I took it to the doorway where the light was and opened it. It was a list. There
 
 I read it twice to be sure. Then I folded it back up the way it had been and put it in my belt, in with my own coppers, and I walked home.
 
-I knew what it was, or I thought I did. It was the younger man's list of the ones who had been taken and the ones who had gone, the names he had said out loud the night before so the room could pray for them. He had dropped it or hidden it, and the guards had walked right past it. If they had found it, every name on there was somebody they could go and ask about, and every family of every name. I should have burned it. I didn't have a fire, and I didn't have a reason I could have given for carrying it either. A collector caught with a list like that in his belt wasn't a collector anymore.
+I knew what it was, or I thought I did. It was the younger man's list of the ones who had been taken and the ones who had gone, the names he had said out loud the night before so the room could pray for them. He had dropped it or hidden it, and the guards had walked right past it. If they had found it, every name on there was someone they could go and ask about, and every family of every name. I should have burned it. I didn't have a fire, and I didn't have a reason I could have given for carrying it either. A collector caught with a list like that in his belt wasn't a collector anymore.
 
-I didn't sleep much. I lay on the cot with my belt still on, and every time I turned over I could feel the papyrus crackle in it against my side. Down in the dye works yard somebody had left a vat uncovered, and the smell came up through the window all night, sour and strong.
+I didn't sleep much. I lay on the cot with my belt still on, and every time I turned over I could feel the papyrus crackle in it against my side. Down in the dye works yard someone had left a vat uncovered, and the smell came up through the window all night, sour and strong.
 
 The woodworker came through the arch the next morning, a little after first light.
 
@@ -66,7 +66,7 @@ He nodded. He stood there leaning on his hand, getting his breath. I took my wat
 
 "Going where?"
 
-He didn't answer that. He took his hand off my counter and straightened up as much as his side would let him, and he went in under the arch and up the street toward the lower market, and the people waiting behind him with their loads stepped back out of his way without anybody telling them to. He went slow, with his hand pressed against his ribs. I watched him until he went around the corner.
+He didn't answer that. He took his hand off my counter and straightened up as much as his side would let him, and he went in under the arch and up the street toward the lower market, and the people waiting behind him with their loads stepped back out of his way without anyone telling them to. He went slow, with his hand pressed against his ribs. I watched him until he went around the corner.
 
 The man with the ink on his finger was in the shade of the arch at the fourth hour with the big man in the brown cloak. He had his sleeve pulled down over his right hand again. Once, around midday, he reached up to rub his eye, and the sleeve fell back, and I saw his wrist. The red marks had gone dark overnight. There were four of them on top, purple, about the size of the end of my fingers, and I knew there was one more underneath. He saw me looking. He pulled the sleeve back down.
 

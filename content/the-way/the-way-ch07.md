@@ -1,6 +1,6 @@
 # Chapter Seven
 
-The clerk came for the week's count on the nineteenth day, the eve of the Sabbath, the same as always. It was a windy morning, which we didn't get much of at that time of year, and the wind was coming straight down the north road and in through the arch, so everybody who came through had their eyes half shut and their cloaks blowing out in front of them. A little before he got there, a man coming in with a load of reed mats lost his head cloth. The wind just lifted it right off him, and it went bowling along the street ahead of him past the date seller's mat, and he went running after it with the mats still on his back, yelling at it to stop. He caught it three doors up. He came back for his token tying it on twice as tight, and he was laughing at himself.
+The clerk came for the week's count on the nineteenth day, the eve of the Sabbath, the same as always. It was a windy morning, which we didn't get much of at that time of year, and the wind was coming straight down the north road and in through the arch, so everyone who came through had their eyes half shut and their cloaks blowing out in front of them. A little before he got there, a man coming in with a load of reed mats lost his head cloth. The wind just took it right off him, and it went bowling along the street ahead of him past the date seller's mat, and he went running after it with the mats still on his back, yelling at it to stop. He caught it three doors up. He came back for his token tying it on twice as tight, and he was laughing at himself.
 
 The clerk came right after that, with his board under his arm and his charcoal in his belt. The two men were in the shade of the arch by then. He didn't look at them.
 
@@ -46,7 +46,7 @@ Nobody had told her anything about her husband. I found that out later. The Temp
 
 The Sabbath was the twentieth day. I spent it in my room with the shutter open. The wind had died down in the night, and the dye works was cold and shut again, and in the morning I could hear families going up toward the Temple, the children running ahead and their mothers calling them back. I lay on the cot and listened to them go by. I thought about the woman with the bundle and the boy holding onto her belt, and how far up the north road two people on foot could get in three days, and I didn't know.
 
-I tried to work it out the way I would have worked out a load. A woman carrying a bundle that big walks slow, and a barefoot boy walks slower. Most of a day to reach the first hill town, maybe, if nobody stopped them and they slept rough. By now they could be past the hill towns and into Samaria, where the council's men didn't have much pull, if they had somewhere to go. Or they could be sitting in somebody's yard two villages up with their names on a list that traveled faster than they did. I went back and forth on it most of the day.
+I tried to work it out the way I would have worked out a load. A woman carrying a bundle that big walks slow, and a barefoot boy walks slower. Most of a day to reach the first hill town, maybe, if nobody stopped them and they slept rough. By now they could be past the hill towns and into Samaria, where the council's men didn't have much pull, if they had somewhere to go. Or they could be sitting in someone's yard two villages up with their names on a list that traveled faster than they did. I went back and forth on it most of the day.
 
 On the twenty-first day, the copper seller came through.
 
@@ -54,9 +54,9 @@ I heard him a long way off, the same as always, his pots and pans rattling on th
 
 "Your gate's got company," he said, and he didn't say it loud.
 
-He took his token and went in, and he didn't look back, and he didn't tell me anything that anybody was saying out on the road.
+He took his token and went in, and he didn't look back, and he didn't tell me anything that anyone was saying out on the road.
 
-I locked up that evening when the light started to go, and I walked home through the lower market. I went past the rope maker's lane without looking down it. I went past the woodworker's shop. The step was empty, and the rag was gone out of the door gap. Somebody had fixed the hinge with a strip of leather nailed across it. The first day of the week was the day after the Sabbath, the day they had always gathered on, because it was the day their teacher's friends said they had found his tomb empty. Somebody told me that much later on. I didn't know any of it then. I only knew she had told me where and when. I wasn't sure, walking, whether I was going because of the woman with the bundle or because of the woodworker's wife on her step or just because I couldn't stand another night of sitting on my cot. All three, maybe. Then I went on past my own turn, and down the street of the potters, where all the jars were stacked out front with ropes over them for the night, and to the bottom of the potters' steps.
+I locked up that evening when the light started to go, and I walked home through the lower market. I went past the rope maker's lane without looking down it. I went past the woodworker's shop. The step was empty, and the rag was gone out of the door gap. Someone had fixed the hinge with a strip of leather nailed across it. The first day of the week was the day after the Sabbath, the day they had always gathered on, because it was the day their teacher's friends said they had found his tomb empty. Someone told me that much later on. I didn't know any of it then. I only knew she had told me where and when. I wasn't sure, walking, whether I was going because of the woman with the bundle or because of the woodworker's wife on her step or just because I couldn't stand another night of sitting on my cot. All three, maybe. Then I went on past my own turn, and down the street of the potters, where all the jars were stacked out front with ropes over them for the night, and to the bottom of the potters' steps.
 
 The lamp shop was at the bottom, on the left. I had walked by it a few times over the years and never paid any attention to it. It had a narrow front, and the shutter was down, and there was a dark doorway beside the shutter. Nobody was standing in the street. I stood across from it for a little bit, the same as I'd stood across from the lane. Then I crossed over and knocked on the door, low, with the flat of my hand, the way I'd seen the woman knock in the yard.
 
@@ -64,15 +64,15 @@ The door opened a crack. It was the door boy.
 
 He looked at me the same way he had at the arch, for a breath too long. Then he opened the door the rest of the way and stood back to let me in. He didn't say anything, and neither did I.
 
-It was a smaller room than the storeroom by the lane. Somebody had hung a cloth over the inside of the shutter so no light would get out into the street. There were shelves all around the walls where the lamp maker used to set out his lamps, and they were empty now except for dust and a few broken ones nobody had bothered to throw out, and the whole place smelled like old clay and old oil. There were two lamps lit, both of them sitting on the floor. There were maybe fifteen people. I knew a few of the faces from the storeroom. The man who used to sit on the stool wasn't there. The mother with the little girl wasn't there either. A younger man was standing at the back of the room talking, very low, and everybody was sitting on the floor with their knees up so they would all fit. The floor was gritty with clay dust, and it got on everybody's clothes where they sat.
+It was a smaller room than the storeroom by the lane. Someone had hung a cloth over the inside of the shutter so no light would get out into the street. There were shelves all around the walls where the lamp maker used to set out his lamps, and they were empty now except for dust and a few broken ones nobody had bothered to throw out, and the whole place smelled like old clay and old oil. There were two lamps lit, both of them sitting on the floor. There were maybe fifteen people. I knew a few of the faces from the storeroom. The man who used to sit on the stool wasn't there. The mother with the little girl wasn't there either. A younger man was standing at the back of the room talking, very low, and everyone was sitting on the floor with their knees up so they would all fit. The floor was gritty with clay dust, and it got on everyone's clothes where they sat.
 
 I stood by the door with my back against the wall, the same as last time.
 
 He didn't talk long. He said the names of some people who had been taken, and some who had gone out of the city, and he didn't say where they had gone. He said the woodworker's name. I knew that was the woodworker's name because his wife was sitting near the front, and when he said it she bent her head down. He said that they would keep meeting, but not twice in the same place, and that nobody should come to this door again after tonight. Then he picked up the loaf.
 
-He said the blessing over it, and everybody said it with him, and I kept my mouth shut the way I had before. He broke it and passed it.
+He said the blessing over it, and everyone said it with him, and I kept my mouth shut the way I had before. He broke it and passed it.
 
-It came around the room hand to hand, everybody tearing off a piece. It got smaller every time. By the time it got to the people near the door, there was only the end of it left, the heel, the hard round end with the crust on three sides. The woodworker's wife had come back toward the door by then. She was sitting on the floor right next to where I was standing, and the heel came to her, and she didn't tear any off. She held it up to me.
+It came around the room hand to hand, everyone tearing off a piece. It got smaller every time. By the time it got to the people near the door, there was only the end of it left, the heel, the hard round end with the crust on three sides. The woodworker's wife had come back toward the door by then. She was sitting on the floor right next to where I was standing, and the heel came to her, and she didn't tear any off. She held it up to me.
 
 She held it about a hand's width from my fingers.
 
@@ -102,7 +102,7 @@ He reached across the counter for it.
 
 I took his wrist before his fingers got there. I'd done it at the gate before, on men who reached for the box. I had his wrist in my right hand, and I turned it a little, enough that his fingers opened, and I put his hand back flat against his own chest and held it there against the front of his clean tunic. I didn't push him, and I didn't hit him. I held it there and looked at him.
 
-The big man took a step forward. The man with the ink lifted his other hand a little, and the big man stopped.
+The big man took a step forward. The man with the ink raised his other hand a little, and the big man stopped.
 
 I let go.
 
@@ -112,4 +112,4 @@ He took his hand off his chest and looked at his wrist. There were red marks on 
 
 He went back to the shade with the big man behind him, and he stood there the rest of the day the same as before. I took the next copper and made the mark. Every so often I looked up and saw him rubbing his wrist.
 
-The honey man paid me without a word and went in fast. I knew what I had done. Up until then I had been a man who didn't say things, and there was no law against a collector keeping his mouth shut. Now I had put my hands on a man who was writing for the council, in front of a guard and a man with honey and anybody else who was looking down the road. He was going to write that down too. I had known it the second I had his wrist, and I would have done it again, and I spent the rest of that afternoon trying to work out which of those two things scared me more.
+The honey man paid me without a word and went in fast. I knew what I had done. Up until then I had been a man who didn't say things, and there was no law against a collector keeping his mouth shut. Now I had put my hands on a man who was writing for the council, in front of a guard and a man with honey and anyone else who was looking down the road. He was going to write that down too. I had known it the second I had his wrist, and I would have done it again, and I spent the rest of that afternoon trying to work out which of those two things scared me more.

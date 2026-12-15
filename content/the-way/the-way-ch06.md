@@ -12,7 +12,7 @@ The man with the ink on his finger had watched the whole thing from the shade. H
 
 I worked the rest of the day the same as always. A woman came in with a load of wool on her back, and a man with jars of oil, and two brothers with a cart of bricks. The scarred guard was standing in the bare dust by the post where his onion skins used to be. The count was small again. When the light started to go I locked the box, and I put the key in my pouch, and I walked up into the city.
 
-I went over it all the way up. They could want me about the count, which was small, or about my evenings, which the clerk had warned me somebody was asking about. They could want me about the yard dust. Or they could want nothing much, a question about a load, and send me home. I had never been called up there for nothing in four years.
+I went over it all the way up. They could want me about the count, which was small, or about my evenings, which the clerk had warned me someone was asking about. They could want me about the yard dust. Or they could want nothing much, a question about a load, and send me home. I had never been called up there for nothing in four years.
 
 The streets up that way were wider and cleaner than the ones I lived on, and the people on them walked slower. It was where the priests' families lived, and the rich men who sat on the council, and the men like the ones who held my contract. Most of the shops were closing. A man was sweeping out the front of a perfume seller's, and the street smelled like his shop for a little way, and then it smelled like the city again.
 
@@ -34,7 +34,7 @@ They had my name. It was on my contract, and the contract was in that building s
 
 "Son of Shimon."
 
-He wrote it down. He wrote it slow and neat, the way a man writes when he means for somebody else to read it later.
+He wrote it down. He wrote it slow and neat, the way a man writes when he means for someone else to read it later.
 
 "Where do you sleep?"
 
@@ -54,13 +54,13 @@ Out front, on the end of the waiting bench, someone had scratched a game board i
 
 Now they had my name twice, on two different boards, and only one of them was for the tolls.
 
-I had spent four years making marks that turned into coppers, and I knew what a board was for. Once a thing is written down, it doesn't go away when the man who wrote it goes home. It sits there, and anybody who comes along later can read it and do something about it. My name and my father's name and the room I slept in were sitting on a board now in a building full of men who answered to the council. I didn't know who would read it next. I didn't know when.
+I had spent four years making marks that turned into coppers, and I knew what a board was for. Once a thing is written down, it doesn't go away when the man who wrote it goes home. It sits there, and anyone who comes along later can read it and do something about it. My name and my father's name and the room I slept in were sitting on a board now in a building full of men who answered to the council. I didn't know who would read it next. I didn't know when.
 
 The woman with the basket came on the seventeenth day.
 
 The two men in the arch had gone by then.
 
-They came every day a little before the fourth hour, and lately they'd been leaving around the ninth, when the loads thinned out. I don't think it was luck that she came after they were gone. She came in from the north road on foot, the same as the first time, with her basket on her arm and a cloth over it and the dust up to her ankles. She set it down on the counter and lifted the cloth so I could see the bread, and she counted out the copper for it before I said anything. She didn't look at the arch. She didn't need to. She had watched it from up the road, I think, until it was empty.
+They came every day a little before the fourth hour, and lately they'd been leaving around the ninth, when the loads thinned out. I don't think it was luck that she came after they were gone. She came in from the north road on foot, the same as the first time, with her basket on her arm and a cloth over it and the dust up to her ankles. She set it down on the counter and pulled back the cloth so I could see the bread, and she counted out the copper for it before I said anything. She didn't look at the arch. She didn't need to. She had watched it from up the road, I think, until it was empty.
 
 I gave her the token. She didn't pick up the basket.
 
@@ -76,15 +76,15 @@ I didn't say anything.
 
 She went on into the city. She didn't look back, and she didn't wait to hear what I'd say, and I didn't say anything to her back this time.
 
-There was a little door cut into the left-hand side of the big gate, low, so a man had to duck going through it, and it had its own bar. At night when the big doors were shut, the night watch opened it for somebody on foot if they knew him and he had a reason, a midwife or a man with a sick father out in one of the villages. They wouldn't open it for a stranger. They wouldn't open it for goods, because goods owed me, and I wasn't there at night. That's how it had always been at my gate, and everybody who used that road knew it.
+There was a little door cut into the left-hand side of the big gate, low, so a man had to duck going through it, and it had its own bar. At night when the big doors were shut, the night watch opened it for someone on foot if they knew him and he had a reason, a midwife or a man with a sick father out in one of the villages. They wouldn't open it for a stranger. They wouldn't open it for goods, because goods owed me, and I wasn't there at night. That's how it had always been at my gate, and everyone who used that road knew it.
 
-So a woman and a boy with a bundle of cloth weren't going to get through that little door before first light unless somebody they knew was standing there, and the only somebody anyone at that gate knew was me.
+So a woman and a boy with a bundle of cloth weren't going to get through that little door before first light unless someone they knew was standing there, and the only someone anyone at that gate knew was me.
 
-I could guess the rest of it without her telling me. Somebody in that woman's house had been taken, or was about to be, and her name or the boy's was on a list, or close enough to one. In daylight there were two men standing in my arch looking at every face that went by. Before first light there was only the night watch and me.
+I could guess the rest of it without her telling me. Someone in that woman's house had been taken, or was about to be, and her name or the boy's was on a list, or close enough to one. In daylight there were two men standing in my arch looking at every face that went by. Before first light there was only the night watch and me.
 
 And I knew what it would cost if it went wrong. The farming rights didn't care much about people going out, but they cared about goods, and a bundle of cloth going out to be sold was goods. If I let it through without a copper and without a mark, it was the first time in four years my tablet had been wrong on purpose. A collector who let goods through for nothing was a thief as far as the contract went. A man lost his stool over that, and his name with it.
 
-I locked up that evening and walked home. I didn't lie down. I sat on the edge of the cot in the dark with my sandals still on, and I listened to the dye works go to sleep below me, and I didn't think about much of anything. I knew I was going. I think I knew it at the counter when she said "before first light," and I sat there for half the night anyway, like sitting there was going to change it.
+I locked up that evening and walked home. I didn't lie down. I sat on the edge of the cot in the unlit room with my sandals still on, and I listened to the dye works go to sleep below me, and I didn't think about much of anything. I knew I was going. I think I knew it at the counter when she said "before first light," and I sat there for half the night anyway, like sitting there was going to change it.
 
 When it was still full dark, I got up and went.
 
@@ -94,13 +94,13 @@ The big doors were shut and barred. There was one small lamp burning in the nich
 
 I hadn't known they'd put him on the night watch. His tall partner was asleep at the other end of the bench with his mouth open.
 
-Of every man on that gate, he was the one I would have picked last. In all the days since he came, he had never said ten words to me. He watched my tablet like he expected it to bite him, and I had always figured that if anybody at that post was going to report me, it would be him. A guard who opened that little door in the dark for somebody who shouldn't go through was risking a lot more than a stool. The Romans flogged men for less. The scarred guard wasn't asleep. He watched me come up out of the dark to my counter, and he didn't get up.
+Of every man on that gate, he was the one I would have picked last. In all the days since he came, he had never said ten words to me. He watched my tablet like he expected it to bite him, and I had always figured that if anyone at that post was going to report me, it would be him. A guard who opened that little door in the night for someone who shouldn't go through was risking a lot more than a stool. The Romans flogged men for less. The scarred guard wasn't asleep. He watched me come up out of the night to my counter, and he didn't get up.
 
 "You're early," he said.
 
 "I am."
 
-I unlocked the box and set the tablet in its groove, the same as any morning, and I stood behind my counter in the dark and waited. He watched me do it. He didn't ask me why, and I didn't tell him.
+I unlocked the box and set the tablet in its groove, the same as any morning, and I stood behind my counter in the night and waited. He watched me do it. He didn't ask me why, and I didn't tell him.
 
 It was cooler than I was used to at that counter. The wall behind me had given up all the day's heat in the night, and the stone was cold against my back when I leaned on it. Down the street the donkey man was snoring, and every so often one of his donkeys shifted and its hobble rope creaked. I stood there and listened to that and watched the mouths of the side streets.
 
@@ -116,7 +116,7 @@ She didn't move right away. I don't think she believed me.
 
 "Go," I said again, and I tipped my head at the little door.
 
-The scarred guard got up off the bench. He went over to the little door and lifted the bar off it and leaned it against the wall, and he pulled the door open, and the cool air from the road came in through it. He stood there holding it. He didn't look at the woman or the boy. He looked out the door at the dark.
+The scarred guard got up off the bench. He went over to the little door and took the bar off it and leaned it against the wall, and he pulled the door open, and the cool air from the road came in through it. He stood there holding it. He didn't look at the woman or the boy. He looked out the door at the night.
 
 The woman ducked through with the bundle catching on the top of the doorway, and she had to push it down to get under. The boy went after her. He looked back once, at the lamp in the niche, I think, not at me. Then they were out, and I heard their feet on the road for a little bit, and then I didn't.
 

@@ -28,9 +28,9 @@ There was a man behind the counter. He was about my age, maybe a little younger,
 
 I stood in the road and watched him do all that, and I didn't know I'd stopped until she touched my arm.
 
-I had been about his age when I took mine. I was twenty and big and I could read and count, which a lot of men in the lower city couldn't, and I had been carrying sacks in the grain market for three years for a wage that barely paid for my bread. A man who worked for the farming rights saw me settle an argument over a scale one day without anybody getting hurt, and he asked me if I could keep a count straight and sit still. The contract paid better than anything I had ever been offered. My father didn't speak to me for most of a month after I signed it. A toll man was a toll man, he said, no matter how honest his count was, and good families didn't sit at the same table with one. I told him a man couldn't pay rent with a good name. It was the same thing I used to throw at Stephen on the roof, turned around a little, and I was proud of it at the time.
+I had been about his age when I took mine. I was twenty and big and I could read and count, which a lot of men in the lower city couldn't, and I had been carrying sacks in the grain market for three years for a wage that barely paid for my bread. A man who worked for the farming rights saw me settle an argument over a scale one day without anyone getting hurt, and he asked me if I could keep a count straight and sit still. The contract paid better than anything I had ever been offered. My father didn't speak to me for most of a month after I signed it. A toll man was a toll man, he said, no matter how honest his count was, and good families didn't sit at the same table with one. I told him a man couldn't pay rent with a good name. It was the same thing I used to throw at Stephen on the roof, turned around a little, and I was proud of it at the time.
 
-There were two town watchmen on the gate, with staves and no spears, sitting on the stone bench in the shade. They looked at everybody coming in, but they didn't stop most of them. When we came up, one of them got up and stood in the way. He wasn't rough about it. He stood there and looked at the three of us.
+There were two town watchmen on the gate, with staves and no spears, sitting on the stone bench in the shade. They looked at everyone coming in, but they didn't stop most of them. When we came up, one of them got up and stood in the way. He wasn't rough about it. He stood there and looked at the three of us.
 
 "Where from?"
 
@@ -92,7 +92,7 @@ From inside, I could see the counter side on, the man on his stool, the box, the
 
 The next one was a man with two baskets of cheese, and the collector knew him. They talked a little, and laughed, and the man paid, and the collector gave him a token, and I watched him make the mark. He made it smaller than the others. I didn't know if that meant anything at his gate. At mine it would have.
 
-That was the thing about sitting on that stool. Everybody who came up to the counter had to stop for the man on it, and a lot of them had to be nice to him, and it was easy to start thinking that meant something. It didn't. They were being nice to the box. I had figured that out in my first year and forgotten it about every week after.
+That was the thing about sitting on that stool. Everyone who came up to the counter had to stop for the man on it, and a lot of them had to be nice to him, and it was easy to start thinking that meant something. It didn't. They were being nice to the box. I had figured that out in my first year and forgotten it about every week after.
 
 Then, a little after, the road outside went empty, and he got up off his stool and stretched, and said something to the watchmen on the bench, and one of them laughed. He went off round the side of the arch, through a little door in the wall there, and didn't come back.
 
@@ -100,9 +100,9 @@ Nobody was on the stool now.
 
 I don't know how long I stood by the well looking at it. My feet hurt. The heel had opened again under the cloth on the climb, and the cloth had slipped down and balled up under my foot, and every step on it had been like walking on a pebble. My back hurt from the wall and the ground and the roof, three nights, and my legs hurt from the hills. The stool was in the shade of the arch. It was a plain wooden stool, the seat worn smooth and a little hollow in the middle where men had sat on it for years.
 
-I went over to it. I walked back across the open place and in under the edge of the arch to the end of the counter, and I stood next to the stool, and I put my hand on the counter. The plank was rough and warm. There was a knot in it, near the edge, that somebody had rubbed smooth.
+I went over to it. I walked back across the open place and in under the edge of the arch to the end of the counter, and I stood next to the stool, and I put my hand on the counter. The plank was rough and warm. There was a knot in it, near the edge, that someone had rubbed smooth.
 
-The watchmen on the bench were looking at me. Neither one of them said anything. Out on the road beyond the arch there wasn't a load in sight, only the heat coming up off the slope, and a long way down it somebody small walking up, too far off to see if they had anything with them.
+The watchmen on the bench were looking at me. Neither one of them said anything. Out on the road beyond the arch there wasn't a load in sight, only the heat coming up off the slope, and a long way down it someone small walking up, too far off to see if they had anything with them.
 
 I stood there. I could feel exactly how it would be to sit down on that stool and put my feet flat and my back against the stone of the arch, in the shade, and wait for the next load, and look at it, and say the price. I knew how it would feel in my legs. I knew how the box would sound when the lid came down.
 
@@ -114,7 +114,7 @@ She had seen all of it. I could tell by her face. She didn't say anything about 
 
 After a little the man came back out of the little door, wiping his mouth, and sat down on his stool, and the next load came in.
 
-We sat there until the worst of the heat was over. People came and went at the well. A man filled his jar and stood drinking out of the dipper and looking at us, and then went away. Two girls came down the street with water jars on their hips and stopped at the well and talked about somebody's wedding until their mother shouted down the street for them. The stalls started to close up for the middle of the day, the awnings coming down one after another, and the street went empty. I ate my loaf there on the step, the whole thing, slowly, and drank out of the skin. It was good bread. It was dry and a little burned on the bottom and I ate every crumb of it, and then I sat with my hands on my knees.
+We sat there until the worst of the heat was over. People came and went at the well. A man filled his jar and stood drinking out of the dipper and looking at us, and then went away. Two girls came down the street with water jars on their hips and stopped at the well and talked about someone's wedding until their mother shouted down the street for them. The stalls started to close up for the middle of the day, the awnings coming down one after another, and the street went empty. I ate my loaf there on the step, the whole thing, slowly, and drank out of the skin. It was good bread. It was dry and a little burned on the bottom and I ate every crumb of it, and then I sat with my hands on my knees.
 
 When the sun had gone round off the street, he said, "All right," and she helped him up, the two tries it always took now, and she put the bundle on her back.
 

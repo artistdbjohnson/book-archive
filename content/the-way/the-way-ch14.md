@@ -16,7 +16,7 @@ A door opened across the open place, and a woman came out with a pot and emptied
 
 I filled the skin. It took two buckets. I held it down in the bucket with both hands and watched the bubbles come up out of the neck of it until they stopped, and I put the stopper in and pushed it down hard. Then I let the bucket back down and tied the rope off to the frame the way I'd found it.
 
-Across from the well there was a long wall, the side of some big house or a storehouse, with no door in it on that side, only plain stone going along the whole edge of the open place. There were people lying down along the bottom of it. I hadn't seen them when I came in, because they were down in the dark and not moving. I saw them now, when one of them sat up.
+Across from the well there was a long wall, the side of some big house or a storehouse, with no door in it on that side, only plain stone going along the whole edge of the open place. There were people lying down along the bottom of it. I hadn't seen them when I came in, because they were down in the shadow of the wall and not moving. I saw them now, when one of them sat up.
 
 He was an old man. He looked over at me by the well.
 
@@ -24,7 +24,7 @@ He was an old man. He looked over at me by the well.
 
 That was all he said. He lay back down.
 
-I went over. There were maybe eight or nine of them along the wall, lying on cloaks and mats, with their bundles under their heads or against the wall behind them. Some of them were asleep and some of them weren't. There was a man with two half-grown sons and a pile of pots in a net next to them. There was a woman with a baby asleep on her chest, and a man who might have been her husband or her brother, sitting up with his back to the wall and his knees up. There was the old man. And at the far end there was somebody all wrapped up in a cloak with his face covered, who never moved the whole night.
+I went over. There were maybe eight or nine of them along the wall, lying on cloaks and mats, with their bundles under their heads or against the wall behind them. Some of them were asleep and some of them weren't. There was a man with two half-grown sons and a pile of pots in a net next to them. There was a woman with a baby asleep on her chest, and a man who might have been her husband or her brother, sitting up with his back to the wall and his knees up. There was the old man. And at the far end there was someone all wrapped up in a cloak with his face covered, who never moved the whole night.
 
 Little villages like that didn't have an inn. A traveler who got caught out after dark slept in the open place by the well, where the village could see him and nobody had to let him inside, and in the morning he went on. I'd heard men at my counter complain about it for years, sleeping on the ground three nights running between one town and the next. I'd never pictured it until I was standing there.
 
@@ -42,7 +42,7 @@ Nobody said anything for a little. Then the man with the sons, without moving hi
 
 "So did we," he said. "Well. This morning. We stopped in every village with the pots."
 
-I didn't say anything to that. He didn't ask me anything else. He didn't ask me why I'd come out, or what I'd done in there, or what I did for a living, and nobody else along that wall asked me either. I sat there and waited for somebody to, and nobody did.
+I didn't say anything to that. He didn't ask me anything else. He didn't ask me why I'd come out, or what I'd done in there, or what I did for a living, and nobody else along that wall asked me either. I sat there and waited for someone to, and nobody did.
 
 I don't know if they'd all come out for the same reason. Some of them, I think, had. The woman with the baby had. I could tell by the way the man with her sat with his back against the wall and his face to the street, and didn't lie down. But nobody said it, and nobody asked it.
 
@@ -52,7 +52,7 @@ The old man turned over toward me.
 
 "No."
 
-He reached into a bag by his head and got something out and held it over to me in the dark. It was a handful of parched grain, the kind people carried on the road, wrapped in a bit of cloth. I took it. I said thank you. He turned back over.
+He reached into a bag by his head and got something out and held it over to me in the night. It was a handful of parched grain, the kind people carried on the road, wrapped in a bit of cloth. I took it. I said thank you. He turned back over.
 
 I ate it a few grains at a time, slow, to make it last. It was hard and dry and tasted of smoke, and I couldn't remember anything tasting better than that. When it was gone, I licked the cloth and folded it up and held it, and in the morning I gave it back to him.
 
@@ -80,13 +80,13 @@ It was a strange way to be hot and cold at once. All down my back the wall was g
 
 There wasn't any sound in that village at all except the people breathing along the wall, and the baby once, and the woman shushing it, and every so often the man with the pots turning over. I could hear the well, a drip somewhere down in it, very far down, and then a long space, and then another drip.
 
-I'd lived my whole life in the city, and I'd never been anywhere at night with that little noise. In the city there was always something. Somebody walking. A door. The watch calling up on the wall. Carts coming in late. And at my gate, all day, every day, the cracked stone in the roadway under the arch, and every wheel that came over it knocking on it twice, once going on and once coming off, so that I used to count the carts by it without looking up.
+I'd lived my whole life in the city, and I'd never been anywhere at night with that little noise. In the city there was always something. Someone walking. A door. The watch calling up on the wall. Carts coming in late. And at my gate, all day, every day, the cracked stone in the roadway under the arch, and every wheel that came over it knocking on it twice, once going on and once coming off, so that I used to count the carts by it without looking up.
 
 I lay there by the wall and I kept hearing it.
 
 I thought about morning at the gate, too. I couldn't help it. I pictured the clerk coming out at first light with the two guards, and the key on the wood, and I tried to see his face when he saw it, and I couldn't. I wondered if they'd go to my room. I wondered if the scarred guard would tell them anything, and I figured he wouldn't, because he never had. I wondered where the woodworker and his wife had gotten to, whether they were lying against some wall like this one a little way up the road or whether they'd been taken in. I didn't know any of it, lying there. I only know some of it now because I was told.
 
-There wasn't any cart. There wasn't any stone. I knew there wasn't. I was a long way up the road in the dark in a village whose name I didn't know, lying on the ground with strangers, and that stone was back under my arch with nobody counting anything over it. But every time I started to go to sleep, I'd hear a wheel go over it, the two knocks, and I'd come awake again and lie there listening, and there wasn't anything to listen to.
+There wasn't any cart. There wasn't any stone. I knew there wasn't. I was a long way up the road at night in a village whose name I didn't know, lying on the ground with strangers, and that stone was back under my arch with nobody counting anything over it. But every time I started to go to sleep, I'd hear a wheel go over it, the two knocks, and I'd come awake again and lie there listening, and there wasn't anything to listen to.
 
 It happened three or four times. Then it stopped happening.
 
@@ -94,7 +94,7 @@ I don't know when I went to sleep. I didn't think I would at all. The last thing
 
 I woke up once in the night. I didn't know where I was. I lay there with my eyes open, looking up at more stars than I'd ever seen over the city, and I couldn't think what room I was in, or why the ceiling was gone, and then I could. I knew where I was. I lay there.
 
-Down the wall the man who'd been sitting up with the woman and the baby was still sitting up. I could see him against the sky. He had his knees up and his arms on his knees, and he was looking at the street. I knew what he was doing, because I had done it from behind a counter for four years. He was watching the one way in. If anyone came down that street in the dark with a torch, he would be the one to see it first and wake her, and they might have the time it takes to grab a baby and run down a lane. That was all a man could do out there, I was starting to learn. Watch, and wake somebody. He saw me move, I think, because he turned his head toward me. Neither one of us said anything. After a little I put my head back down on the skin.
+Down the wall the man who'd been sitting up with the woman and the baby was still sitting up. I could see him against the sky. He had his knees up and his arms on his knees, and he was looking at the street. I knew what he was doing, because I had done it from behind a counter for four years. He was watching the one way in. If anyone came down that street at night with a torch, he would be the one to see it first and wake her, and they might have the time it takes to grab a baby and run down a lane. That was all a man could do out there, I was starting to learn. Watch, and wake someone. He saw me move, I think, because he turned his head toward me. Neither one of us said anything. After a little I put my head back down on the skin.
 
 The next time I woke up, it was gray. The man with the sons was already up and tying the net of pots onto his back, and the boys were stamping their feet and yawning. The old man was sitting up eating something out of his bag. The wrapped-up one at the end of the wall was gone. I never saw his face.
 

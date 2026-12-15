@@ -10,7 +10,7 @@ At the gate the guards were already out at the road end of the arch with their s
 
 The man with the stool came out to the shade a little after the second hour, with the man with the ink on his finger. The brown-cloak man didn't come. The two of them stood where they always stood, and the man with the stool wrote, and the man with the ink watched the road.
 
-It was a busy morning. Everybody who'd been held at the end of the arch the day before seemed to have come back to try again. A man came in with a load of tanned hides for the hide sellers, and another with roof timbers lashed on two donkeys, and he had to back them up twice to get them round the corner of my counter. A woman brought in a load of wool. A man going out had six jars of honey in straw and wanted to tell me they were for his own table.
+It was a busy morning. Everyone who'd been held at the end of the arch the day before seemed to have come back to try again. A man came in with a load of tanned hides for the hide sellers, and another with roof timbers lashed on two donkeys, and he had to back them up twice to get them round the corner of my counter. A woman brought in a load of wool. A man going out had six jars of honey in straw and wanted to tell me they were for his own table.
 
 "Six jars," I said.
 
@@ -120,15 +120,15 @@ I couldn't see their faces from that far. I didn't need to see their faces.
 
 I didn't call out to them, and I didn't try to catch up. I could have caught up. I'd have been on them before full dark, the way he was walking. I kept back, and I walked behind them at their pace, which was slower than mine, and every time he stopped I stopped too, and stood in the road and waited for him to go on.
 
-Once I looked back. The gate was up on its slope behind me with the wall going off both ways from it, and the arch was dark already, and somebody up there was swinging the big doors shut. I couldn't see my counter from there. I couldn't see anything in the arch at all.
+Once I looked back. The gate was up on its slope behind me with the wall going off both ways from it, and the arch was dark already, and someone up there was swinging the big doors shut. I couldn't see my counter from there. I couldn't see anything in the arch at all.
 
 I turned round and went on.
 
-It came to me then what I had left behind, and it came in no kind of order. The half loaf on the shelf. My blanket. The lamp I hadn't lit, full of oil. Four years of marks, and a stool, and a key I'd carried every day of those four years, and the name of a man with a contract, which was the only kind of name I'd had in that city since I was grown. None of it was much. It was all I had, and I had walked off from it in about the time it takes to drink a cup of water.
+It came to me then what I had left behind, and it came in no order. The half loaf on the shelf. My blanket. The lamp I hadn't lit, full of oil. Four years of marks, and a stool, and a key I'd carried every day of those four years, and the name of a man with a contract, which was the only name I'd had in that city since I was grown. None of it was much. It was all I had, and I had walked off from it in about the time it takes to drink a cup of water.
 
-I'd been up this road before, but only as far as the first village, when I was a boy, walking behind my father to buy a goat from a man he knew there. My father had talked the whole way. I didn't remember anything he'd said. I remembered the goat wouldn't walk and he'd had to carry it the last part, swearing at it, and that I'd laughed so hard I had to sit down in the road. I didn't know the road past that village. I'd never had any reason to. I knew where it went, the way everybody at the northern gate knew. It ran up through the hill country, past the towns where the farmers and the shepherds lived, and on into Samaria, where our people and the Samaritans had hated each other for longer than anybody could remember, and then up through Galilee, and from there a man could keep going all the way to Damascus if he had a reason and the legs for it. I had taken tolls off loads from every one of those places. I had never been to a single one of them.
+I'd been up this road before, but only as far as the first village, when I was a boy, walking behind my father to buy a goat from a man he knew there. My father had talked the whole way. I didn't remember anything he'd said. I remembered the goat wouldn't walk and he'd had to carry it the last part, swearing at it, and that I'd laughed so hard I had to sit down in the road. I didn't know the road past that village. I'd never had any reason to. I knew where it went, the way everyone at the northern gate knew. It ran up through the hill country, past the towns where the farmers and the shepherds lived, and on into Samaria, where our people and the Samaritans had hated each other for longer than anyone could remember, and then up through Galilee, and from there a man could keep going all the way to Damascus if he had a reason and the legs for it. I had taken tolls off loads from every one of those places. I had never been to a single one of them.
 
-I had nine coppers. At the gate a copper bought a loaf, or two small ones if the baker liked a man. If I was careful and somebody gave me water, nine coppers was bread for a week or two. I didn't know what came after that, and I didn't let myself think about it yet.
+I had nine coppers. At the gate a copper bought a loaf, or two small ones if the baker liked a man. If I was careful and someone gave me water, nine coppers was bread for a week or two. I didn't know what came after that, and I didn't let myself think about it yet.
 
 The fields on both sides were all stones and terraces, with the barley cut and gone, and the stubble was gray in the last light. Somewhere off to the right there were sheep being brought in, and a dog working them.
 
@@ -138,6 +138,6 @@ I had the strap of the water skin over my shoulder and my coppers in my belt, an
 
 A man came the other way with a torch, going in late toward the city, and he said, "They'll have the doors shut," and I said I knew. He went on, and his torch got small behind me.
 
-It got dark. The first lamps came on in a village off to the left of the road, and I could smell somebody's supper cooking a long way off. Up ahead the two of them had stopped at the side of the road, at a place where there was a wall and a tree, and I saw her put the bundles down and help him sit.
+It got dark. The first lamps came on in a village off to the left of the road, and I could smell someone's supper cooking a long way off. Up ahead the two of them had stopped at the side of the road, at a place where there was a wall and a tree, and I saw her put the bundles down and help him sit.
 
 I stopped too, back where they couldn't see me, and I sat down at the side of the road on a stone with the skin across my knees.

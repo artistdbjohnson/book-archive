@@ -2,7 +2,7 @@
 
 The next village was an hour on, and past it the road ran down a long slope with a bank on the right and a drop on the left, and halfway down, on the left under the road, there were flat stones set into the bank in steps going down, and a spring coming out of the rock at the bottom into a stone trough, and we drank there and I filled the skin again to the top.
 
-After that the road came down off the high ground into a wider valley, with fields on both sides of it, most of them cut, the stubble standing pale and short in long rows. There were more people on the road down there, farm people mostly, going out to their fields and coming back, and some going north like us with bundles, and nobody looked at anybody.
+After that the road came down off the high ground into a wider valley, with fields on both sides of it, most of them cut, the stubble standing pale and short in long rows. There were more people on the road down there, farm people mostly, going out to their fields and coming back, and some going north like us with bundles, and nobody looked at anyone.
 
 It was hot again by midday. My heel had opened at the well in the morning and stayed open, and every step the back of the sandal rubbed it, and after the first hour I stopped feeling each one and felt only the heat of it, all the time. He was walking worse than he had been in the morning, and she had her arm through his, and every so often he'd stop and stand with his hand flat against his side and his eyes shut, and she'd stand with him, and I'd stand a little way off and wait. When he opened his eyes we'd start again.
 
@@ -28,7 +28,7 @@ He said he could. He couldn't, the first time. The second time we got him up bet
 
 It was her husband's house. It was a good way up, on the left, a house with a courtyard in front and a wall round it and a wide gate, and as soon as we came in at the gate I could smell it. Oil. The whole place smelled of olive oil, old oil, strong enough that I could taste it in the back of my throat. There was a press in a shed on one side of the courtyard, a big round stone basin with a stone wheel standing up in it on its edge, and a long beam going back into the wall for the pressing, and the ground all round it was dark and shiny, soaked through with years of oil. There were jars standing in a row along the wall, big ones, stoppered, taller than the boy who came out of the house to see who it was.
 
-I had taken tolls on oil every day for four years, and I had never once seen where it came from. I knew how it worked from men at my counter. At harvest they crushed the olives under that stone wheel, with a donkey walking it around and around the basin, and then they packed the mash into flat baskets and stacked them under the beam, and hung stones off the end of it to squeeze the oil down into a pit. The first oil out was the best, and that was what came through my gate in the sealed jars for the rich houses. I had always thought of it as so much a jar. Standing in that courtyard, it smelled like somebody's whole year.
+I had taken tolls on oil every day for four years, and I had never once seen where it came from. I knew how it worked from men at my counter. At harvest they crushed the olives under that stone wheel, with a donkey walking it around and around the basin, and then they packed the mash into flat baskets and stacked them under the beam, and hung stones off the end of it to squeeze the oil down into a pit. The first oil out was the best, and that was what came through my gate in the sealed jars for the rich houses. I had always thought of it as so much a jar. Standing in that courtyard, it smelled like someone's whole year.
 
 The woman put her water jar down and called into the house, and a man came out. He was a big man about fifty, with a round belly and thick arms and a short black beard, and his tunic was dark down the front with oil. He looked at the woodworker hanging between us. He looked at his wife.
 
@@ -40,7 +40,7 @@ The woman put her water jar down and called into the house, and a man came out. 
 
 He looked at her, and at me, and at the woodworker, and he didn't ask anything else.
 
-He knew what it meant, I think. By then every village on that road had seen people coming up from Jerusalem with bundles, and every one of them had heard why. A man who took in somebody from the city that month was taking in whatever came up the road after him. I watched him decide it. It didn't take him long.
+He knew what it meant, I think. By then every village on that road had seen people coming up from Jerusalem with bundles, and every one of them had heard why. A man who took in someone from the city that month was taking in whatever came up the road after him. I watched him decide it. It didn't take him long.
 
 "Put him in there," he said, and pointed at a door. "There's a mat." He turned to his wife. "Get him water."
 
@@ -50,7 +50,7 @@ I went back out into the courtyard and stood there. I didn't know what to do wit
 
 The man was in the press shed, trying to walk one of the big empty jars across the floor from the beam to the wall, rocking it from side to side on its bottom edge. I went over and took the other side of it without asking, and we walked it across between us, and stood it with the others. It was heavier than it looked. He grunted, and nodded at me, and went to get the next one, and I helped him with that too, and the one after it. Then there weren't any more.
 
-The boy was standing by the jars, looking at me. He was about seven. He had a stick in his hand that he'd been hitting the jars with, gently, one after the other, before we came. He was barefoot on one side. The sandal on his other foot had a broken strap, and somebody had tied the two ends of it together in a big lumpy knot over the top of his foot, and while he stood there looking at me he bent down and picked at it with his fingers.
+The boy was standing by the jars, looking at me. He was about seven. He had a stick in his hand that he'd been hitting the jars with, gently, one after the other, before we came. He was barefoot on one side. The sandal on his other foot had a broken strap, and someone had tied the two ends of it together in a big lumpy knot over the top of his foot, and while he stood there looking at me he bent down and picked at it with his fingers.
 
 "Leave that," his father said, from the door of the press shed. The boy stopped picking at it. After a little he started again.
 
@@ -130,7 +130,7 @@ I went over to the press shed and found the mat, rolled up on a shelf beside the
 
 I lay down on my back. Through the door of the shed I could see the courtyard, and the lamp on the step burning down, and the dark doorway of the storeroom across the way. I could hear him in there. I could hear him breathing, in and out, slow, and her voice once, saying something low, and then nothing but the breathing.
 
-I lay there and thought about the day. The man hadn't asked us anything, and he had fed us first, before his own boy had finished. I had held out a copper to him the way I would have at any counter, because that was the only way I knew to make things even, and he had looked at it like it was something I'd stepped in. I didn't know yet what to do with people who wouldn't take a copper. All my life, paying was how I kept from owing anybody.
+I lay there and thought about the day. The man hadn't asked us anything, and he had fed us first, before his own boy had finished. I had held out a copper to him the way I would have at any counter, because that was the only way I knew to make things even, and he had looked at it like it was something I'd stepped in. I didn't know yet what to do with people who wouldn't take a copper. All my life, paying was how I kept from owing anyone.
 
 I thought about the woodworker's side, too, and whether a day lying on a mat would do anything for it. I didn't know enough about broken ribs to say. I knew men at the gate who had cracked one falling off a load and walked around with it for a month, cursing. I also knew he was older than those men, and he had walked four days on it, and he hadn't eaten much in two.
 
